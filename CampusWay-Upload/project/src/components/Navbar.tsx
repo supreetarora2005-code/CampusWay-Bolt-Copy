@@ -9,6 +9,7 @@ const NAV_ITEMS = [
   { to: '/', key: 'nav.home' },
   { to: '/explore', key: 'nav.explore' },
   { to: '/directory', key: 'nav.directory' },
+  { to: '/academic-hub', key: 'nav.academicHub' },
   { to: '/about', key: 'nav.about' },
 ];
 

@@ -7,6 +7,7 @@ import ExplorePage from '@/pages/ExplorePage';
 import DirectoryPage from '@/pages/DirectoryPage';
 import LocationDetailsPage from '@/pages/LocationDetailsPage';
 import AboutPage from '@/pages/AboutPage';
+import AcademicHubPage from '@/pages/AcademicHubPage';
 import { AuthProvider } from '@/auth/AuthContext';
 import LoginPage from '@/auth/LoginPage';
 import SignupPage from '@/auth/SignupPage';
@@ -38,6 +39,7 @@ export default function App() {
               <Route path="/directory" element={<DirectoryPage />} />
               <Route path="/location/:id" element={<LocationDetailsPage />} />
               <Route path="/about" element={<AboutPage />} />
+              <Route path="/academic-hub" element={<AcademicHubPage />} />
               <Route path="/login" element={<LoginPage />} />
               <Route path="/signup" element={<SignupPage />} />
               <Route path="/forgot-password" element={<ForgotPasswordPage />} />

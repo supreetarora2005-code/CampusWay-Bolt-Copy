@@ -25,6 +25,7 @@ const T: Dict = {
   'nav.explore': { en: 'Explore', kn: 'ಅನ್ವೇಷಿಸಿ', hi: 'एक्सप्लोर' },
   'nav.directory': { en: 'Directory', kn: 'ಡೈರೆಕ್ಟರಿ', hi: 'डायरेक्टरी' },
   'nav.about': { en: 'About', kn: 'ನಮ್ಮ ಬಗ್ಗೆ', hi: 'हमारे बारे में' },
+  'nav.academicHub': { en: 'Academic Hub', kn: 'ಶೈಕ್ಷಣಿಕ ಕೇಂದ್ರ', hi: 'शैक्षणिक केंद्र' },
   'nav.find': { en: 'Find a Location', kn: 'ಸ್ಥಳ ಹುಡುಕಿ', hi: 'स्थान खोजें' },
 
   // Hero
