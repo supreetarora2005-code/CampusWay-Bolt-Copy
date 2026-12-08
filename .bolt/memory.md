@@ -2,36 +2,37 @@
 
 ## Product intent & audience
 
-- Location directory / exploration app with locations, directory, explore, and location-detail pages.
-- Multi-language support planned for EN / HI / KN (English, Hindi, Kannada); auth screens currently English-only.
-- Admin-gated tools; admin status is database-controlled, never app-settable.
-- Development proceeds in phases; Phase 3 (auth) complete, Phase 4 (interactive map) next.
+- CampusWay: campus location directory/exploration app — Home, Explore Campus, Directory, Location Details, About, Academic Hub, auth pages.
+- Multi-language UI (EN/HI/KN) via language context for page copy, names, and descriptions.
+- Academic Hub supports student/professor roles with invite-token section joining and admin-approved professor access.
+- Repo imported from GitHub as `CampusWay-Upload/project/` (one level below workspace root).
 
 ## Brand personality & voice
 
-- Professional, clear, instructional tone in user-facing copy and summaries.
-- Contributor-facing communication is concise and action-oriented.
+- Professional, clear, instructional tone; concise action-oriented contributor communication.
+- "Verified data only" philosophy: walking directions and mapping gated to locations with precise, verified coordinates; UI explains why unofficial listings lack map pins.
 
 ## Visual design & UX direction
 
-- Navbar: desktop and mobile variants; visitor state shows Log In / Sign Up buttons; signed-in state shows circular avatar with initial → dropdown (Profile, Admin Dashboard for admins, Sign Out).
-- Auth pages: email-format validation, live password-strength feedback, confirm-password matching, show/hide password toggle, error/success messaging.
-- Password reset: forgot-password page emails reset link; reset page enforces same strength rules.
-- Profile page: name/email display, admin tools when applicable, name update, password change, sign out.
-- Session persistence across reloads.
-- Location descriptions fixed to render and search correctly across Directory, Explore, and Location Details; searches respect selected language.
+- Tailwind 3 with custom navy/teal palette; fonts Plus Jakarta Sans / Sora; lucide-react icons.
+- Map (Leaflet + react-leaflet, lazy-loaded): OpenStreetMap tiles, dot markers, distinct selected/user markers, route polyline, auto-flying camera helper, popups with category/description/precision warnings.
+- Explore: URL-param destination selection, browser geolocation, walking routes with distance/time and error handling.
+- Directory/Home: URL-param search + category filters, live stats, category grid, quick-link chips.
+- Auth: email validation, password-strength feedback, show/hide toggle, confirm-password matching.
 
 ## Decisions, constraints & rationale
 
-- Admin role sourced only from database profile; granting admin is a trusted manual step outside the app.
-- Email-confirmation flow conditional on email-verification being enabled; otherwise user is signed in immediately after registration.
-- Profile auto-created on first signup.
-- Auth UI text deferred to English-only for now; EN/HI/KN translation to be added later.
-- Phase 4 will replace placeholder diagram with real interactive map using Leaflet + OpenStreetMap driven by database.
+- Stack: React 18 + TS + Vite 7, react-router v7, SWR, react-hook-form, supabase-js.
+- Vite `envDir` points two levels up (workspace root) — env vars must live at `/home/project`, not project folder; missing vars throw a clear startup error.
+- Env var names: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` (fallbacks: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`); `.env.example` documents them, no `.env` exists.
+- Admin role only via DB (`profiles.is_admin`, security-definer helper); profiles auto-created at signup via trigger.
+- Academic Hub RPCs: `join_academic_section`, `get_academic_section_roster`, `list_professor_access_requests`, `request_academic_professor_access`, `review_professor_access_request`, `create_academic_section`, `create_academic_invite`, `revoke_academic_invite`; RLS policies enforce access server-side.
+- Two conflicting migration sets: root `supabase/migrations/` (applied: `campus_locations`, `faqs`, `profiles`, seed) vs project-folder set (NOT applied: verified locations, `campus_categories`, `campus_directory_entries`, full Academic Hub schema). Frontend depends on the unapplied set; `campus_locations` definitions differ between the two.
+- Static inspection found no broken imports; typecheck/build not run (deps not installed, per user request).
 
 ## Open questions & assumptions
 
-- Live auth flow (signup, email delivery, signin) still needs browser verification.
-- Which email provider/service is configured for confirmation and reset links is unconfirmed.
-- Whether full EN/HI/KN translations for auth screens are still desired before launch.
-- Map data schema and tile-source preferences for Phase 4 not yet specified.
+- Dependencies not installed; first install must run inside `CampusWay-Upload/project/`.
+- Env vars need to be provided at workspace root or via hosting injection before app will start.
+- Project-folder migrations must be applied and the duplicate `campus_locations` definitions reconciled before Directory/Home stats/Academic Hub work against the live DB.
+- Live auth flow and email provider configuration still unverified.
