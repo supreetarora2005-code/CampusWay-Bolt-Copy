@@ -23,16 +23,19 @@
 ## Decisions, constraints & rationale
 
 - Stack: React 18 + TS + Vite 7, react-router v7, SWR, react-hook-form, supabase-js.
-- Vite `envDir` points two levels up (workspace root) — env vars must live at `/home/project`, not project folder; missing vars throw a clear startup error.
-- Env var names: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` (fallbacks: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`); `.env.example` documents them, no `.env` exists.
+- Vite `envDir` points two levels up — env config lives only at `/home/project/.env` (workspace root), which now exists with exactly two vars: `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`; key names correct, only values need changing. Fallback `NEXT_PUBLIC_…` names are unused.
+- Intended Supabase project is `qfkgutbtqbpeghoicsjc`; current `.env` still points at old project `hheaktwfvzkcnfvybrzd` (URL + anon key both need updating).
+- Bolt workspace's Supabase integration is also bound to the old `hheaktwf…` project — must be re-linked by the user (Bolt connection settings) before DB tools can inspect `qfkgutbt…`.
+- `qfkgutbt…` confirmed reachable (standard unauthorized REST response, healthy); its schema (7 tables / 13 functions / 18 policies expected) not yet verifiable from workspace — user has verified on their side.
 - Admin role only via DB (`profiles.is_admin`, security-definer helper); profiles auto-created at signup via trigger.
-- Academic Hub RPCs: `join_academic_section`, `get_academic_section_roster`, `list_professor_access_requests`, `request_academic_professor_access`, `review_professor_access_request`, `create_academic_section`, `create_academic_invite`, `revoke_academic_invite`; RLS policies enforce access server-side.
-- Two conflicting migration sets: root `supabase/migrations/` (applied: `campus_locations`, `faqs`, `profiles`, seed) vs project-folder set (NOT applied: verified locations, `campus_categories`, `campus_directory_entries`, full Academic Hub schema). Frontend depends on the unapplied set; `campus_locations` definitions differ between the two.
+- Academic Hub RPCs: `join_academic_section`, `get_academic_section_roster`, `list_professor_access_requests`, `request_academic_professor_access`, `review_professor_access_request`, `create_academic_section`, `create_academic_invite`, `revoke_academic_invite`; RLS enforced server-side.
+- Two conflicting migration sets: root `supabase/migrations/` (applied to old project: `campus_locations`, `faqs`, `profiles`, seed) vs project-folder set (verified locations, `campus_categories`, `campus_directory_entries`, full Academic Hub schema). `campus_locations` definitions differ between the two.
+- Strict user constraints: no migration apply/modify, no code or schema changes, never expose secret keys; anon/publishable key (from Supabase dashboard → Project Settings → API) is browser-safe, `service_role` must never be used in frontend.
 - Static inspection found no broken imports; typecheck/build not run (deps not installed, per user request).
 
 ## Open questions & assumptions
 
+- Awaiting user approval before updating the two `.env` values; workspace Supabase re-link must be done by the user (outside assistant's reach).
+- App restart needed after env change; live auth flow and email provider config on `qfkgutbt…` still unverified.
 - Dependencies not installed; first install must run inside `CampusWay-Upload/project/`.
-- Env vars need to be provided at workspace root or via hosting injection before app will start.
-- Project-folder migrations must be applied and the duplicate `campus_locations` definitions reconciled before Directory/Home stats/Academic Hub work against the live DB.
-- Live auth flow and email provider configuration still unverified.
+- Project-folder migrations vs applied root set still unreconciled; Directory/Home stats/Academic Hub depend on the unapplied schema (expected present on `qfkgutbt…`, pending verification after re-link).
