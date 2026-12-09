@@ -52,7 +52,7 @@ export default function AboutPage() {
             Find Your Way Across RNSIT Campus
           </h1>
           <p className="mt-5 max-w-2xl leading-relaxed text-navy-100 sm:text-lg">
-            CampusWay is a campus directory and interactive map for RNSIT. Survey points and the recorded trace are shown for reference; walking directions will use only pedestrian connections confirmed in the field.
+            CampusWay is a campus directory and interactive map for RNSIT. The user-confirmed walking survey is preserved as a provisional path network; each connection must pass geometry and on-site walkability checks before directions use it.
           </p>
         </div>
       </section>
@@ -68,7 +68,7 @@ export default function AboutPage() {
               a single, easy-to-use map and directory that works on any device.
             </p>
             <p className="mt-4 leading-relaxed text-navy-600">
-              CampusWay uses canonical campus names alongside the supplied GPS survey. The recorded trace is shown for reference only, not as a walking route; pedestrian connections must be field-verified before directions are enabled.
+              CampusWay uses canonical campus names alongside the supplied GPS survey. The user-confirmed walking trace is preserved as a provisional path network; each connection needs geometric and on-site walkability validation before directions can use it.
             </p>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
@@ -109,7 +109,7 @@ export default function AboutPage() {
               },
               {
                 title: 'Route Planning',
-                text: 'Only field-verified pedestrian connections can produce a walking route; the supplied trace is for reference only.'
+                text: 'The recorded walking trace forms a provisional network. Only connections validated for geometry and on-site walkability can produce a route.'
               },
             ].map((f) => (
               <div
