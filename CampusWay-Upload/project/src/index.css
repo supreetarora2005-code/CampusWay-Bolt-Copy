@@ -17,6 +17,10 @@
   font-family: inherit;
 }
 
+.leaflet-container.campus-map-surface {
+  @apply bg-navy-50;
+}
+
 .campus-map-marker {
   border: 0;
   background: transparent;
@@ -38,6 +42,11 @@
   transform: scale(1.25);
   background: #0f172a;
   box-shadow: 0 0 0 6px rgb(13 148 136 / 22%), 0 2px 8px rgb(15 23 42 / 30%);
+}
+
+.campus-map-marker__dot--start {
+  transform: scale(1.15);
+  background: #d97706;
 }
 
 .campus-map-user__dot {

@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Search, MapPin, Navigation, BookOpen, UtensilsCrossed, GraduationCap, ArrowRight, Compass, Quote } from 'lucide-react';
 import CampusMap from '@/components/CampusMapLoader';
 import { useLanguage } from '@/i18n/LanguageContext';
-import { getCategoryName, useCampusDirectory, type VerifiedCampusLocation } from '@/data/verified-campus';
+import { CAMPUSWAY_CATEGORIES, CAMPUSWAY_LOCATIONS, getCampuswayCategoryName, type CampuswayLocation } from '@/data/campusway-navigation';
 
 const QUICK_LINKS: { key: string; query: string; icon: typeof Search }[] = [
   { key: 'quick.library', query: 'library', icon: BookOpen },
@@ -16,21 +16,22 @@ export default function HomePage() {
   const [query, setQuery] = useState('');
   const navigate = useNavigate();
   const { lang, t } = useLanguage();
-  const { categories, locations, entries, isLoading, error } = useCampusDirectory();
+  const categories = CAMPUSWAY_CATEGORIES;
+  const locations = CAMPUSWAY_LOCATIONS.filter((location) => location.latitude !== null && location.longitude !== null);
 
   const submitSearch = (e: React.FormEvent) => {
     e.preventDefault();
     navigate(query.trim() ? `/directory?q=${encodeURIComponent(query.trim())}` : '/directory');
   };
 
-  const goToExploreWith = (location: VerifiedCampusLocation) =>
-    navigate(`/explore?destination=${encodeURIComponent(location.slug)}`);
-  const routeableCount = locations.filter((location) => location.isRouteable).length;
-  const directoryRecordCount = new Set([...locations.map(({ slug }) => slug), ...entries.map(({ slug }) => slug)]).size;
+  const goToExploreWith = (location: CampuswayLocation) =>
+    navigate(`/explore?destination=${encodeURIComponent(location.id)}`);
+  const routeableCount = 0;
+  const directoryRecordCount = CAMPUSWAY_LOCATIONS.length;
   const stats = [
-    { value: isLoading ? '—' : String(directoryRecordCount), key: 'stats.listings' },
-    { value: isLoading ? '—' : String(categories.length), key: 'stats.categories' },
-    { value: isLoading ? '—' : String(routeableCount), key: 'stats.walkable' },
+    { value: String(directoryRecordCount), key: 'stats.listings' },
+    { value: String(categories.length), key: 'stats.categories' },
+    { value: String(routeableCount), key: 'stats.walkable' },
   ];
 
   return (
@@ -118,13 +119,12 @@ export default function HomePage() {
           <div className="relative">
             <div className="overflow-hidden rounded-3xl border border-white/15 shadow-2xl shadow-navy-950/50">
               <div className="h-[320px] sm:h-[420px]">
-                <CampusMap locations={locations} onSelectLocation={goToExploreWith} />
+                <CampusMap locations={locations} showSurveyTrace onSelectSurveyLocation={goToExploreWith} />
               </div>
             </div>
-            {error && <p className="mt-3 rounded-xl bg-white px-4 py-3 text-sm text-red-700" role="alert">Verified campus locations could not be loaded.</p>}
             <div className="absolute -bottom-5 left-6 hidden rounded-2xl bg-white px-5 py-3.5 shadow-card-hover sm:block">
-              <p className="text-xs font-medium text-navy-500">Verified locations</p>
-              <p className="text-sm font-bold text-navy-900">{isLoading ? 'Loading…' : `${locations.length} mapped`}</p>
+              <p className="text-xs font-medium text-navy-500">Surveyed locations</p>
+              <p className="text-sm font-bold text-navy-900">{locations.length} points · paths unverified</p>
             </div>
           </div>
         </div>
@@ -152,21 +152,18 @@ export default function HomePage() {
         </div>
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
           {categories.map((category) => {
-            const recordCount = new Set([
-              ...locations.filter((location) => location.category.slug === category.slug).map(({ slug }) => slug),
-              ...entries.filter((entry) => entry.category.slug === category.slug).map(({ slug }) => slug),
-            ]).size;
+            const recordCount = CAMPUSWAY_LOCATIONS.filter((location) => location.category === category).length;
 
             return (
               <Link
-                key={category.slug}
-                to={`/directory?category=${encodeURIComponent(category.slug)}`}
+                key={category}
+                to={`/directory?category=${encodeURIComponent(category)}`}
                 className="group rounded-2xl border border-navy-100 bg-white p-6 text-center shadow-card transition hover:-translate-y-1 hover:border-teal-300 hover:shadow-card-hover"
               >
                 <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-teal-50 text-teal-600 transition group-hover:bg-teal-500 group-hover:text-white">
                   <MapPin size={20} />
                 </span>
-                <p className="mt-4 text-sm font-semibold text-navy-900">{getCategoryName(category, lang)}</p>
+                <p className="mt-4 text-sm font-semibold text-navy-900">{getCampuswayCategoryName(category, lang)}</p>
                 <p className="mt-1 text-xs text-navy-500">
                   {recordCount} {t(recordCount === 1 ? 'section.record' : 'section.records')}
                 </p>

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "Dijkstra over verifiedPedestrianEdges only",
+  "verifiedPedestrianEdgeCount": 0,
+  "tests": [
+    {
+      "from": "Main Gate",
+      "to": "Mechanical Block",
+      "fromLocationId": "main-gate",
+      "toLocationId": "mechanical-block",
+      "endpointCoordinatesAvailable": true,
+      "status": "unavailable_no_verified_pedestrian_path",
+      "route": null,
+      "alternatives": [],
+      "estimatedWalkingMinutes": null,
+      "verification": "passed: no confirmed route is presented while all surveyed edges remain unverified"
+    },
+    {
+      "from": "Main Gate",
+      "to": "Library",
+      "fromLocationId": "main-gate",
+      "toLocationId": "library",
+      "endpointCoordinatesAvailable": true,
+      "status": "unavailable_no_verified_pedestrian_path",
+      "route": null,
+      "alternatives": [],
+      "estimatedWalkingMinutes": null,
+      "verification": "passed: no confirmed route is presented while all surveyed edges remain unverified"
+    },
+    {
+      "from": "Library",
+      "to": "Canteen",
+      "fromLocationId": "library",
+      "toLocationId": "canteen",
+      "endpointCoordinatesAvailable": true,
+      "status": "unavailable_no_verified_pedestrian_path",
+      "route": null,
+      "alternatives": [],
+      "estimatedWalkingMinutes": null,
+      "verification": "passed: no confirmed route is presented while all surveyed edges remain unverified"
+    },
+    {
+      "from": "Civil & AIML Block",
+      "to": "Administrative Block",
+      "fromLocationId": "civil-aiml-block",
+      "toLocationId": "administrative-block",
+      "endpointCoordinatesAvailable": true,
+      "status": "unavailable_no_verified_pedestrian_path",
+      "route": null,
+      "alternatives": [],
+      "estimatedWalkingMinutes": null,
+      "verification": "passed: no confirmed route is presented while all surveyed edges remain unverified"
+    },
+    {
+      "from": "Gymnasium",
+      "to": "New CSE Block",
+      "fromLocationId": "gymnasium",
+      "toLocationId": "new-cse-block",
+      "endpointCoordinatesAvailable": true,
+      "status": "unavailable_no_verified_pedestrian_path",
+      "route": null,
+      "alternatives": [],
+      "estimatedWalkingMinutes": null,
+      "verification": "passed: no confirmed route is presented while all surveyed edges remain unverified"
+    },
+    {
+      "from": "Boys Hostel",
+      "to": "Academic Block 1",
+      "fromLocationId": "boys-hostel",
+      "toLocationId": "academic-block-1",
+      "endpointCoordinatesAvailable": false,
+      "status": "unavailable_no_verified_pedestrian_path",
+      "route": null,
+      "alternatives": [],
+      "estimatedWalkingMinutes": null,
+      "verification": "passed: no confirmed route is presented while all surveyed edges remain unverified"
+    },
+    {
+      "from": "C Ground",
+      "to": "Canara Bank",
+      "fromLocationId": "c-ground",
+      "toLocationId": "canara-bank",
+      "endpointCoordinatesAvailable": true,
+      "status": "unavailable_no_verified_pedestrian_path",
+      "route": null,
+      "alternatives": [],
+      "estimatedWalkingMinutes": null,
+      "verification": "passed: no confirmed route is presented while all surveyed edges remain unverified"
+    },
+    {
+      "from": "Boys Hostel",
+      "to": "Library",
+      "fromLocationId": "boys-hostel",
+      "toLocationId": "library",
+      "endpointCoordinatesAvailable": true,
+      "status": "unavailable_no_verified_pedestrian_path",
+      "route": null,
+      "alternatives": [],
+      "estimatedWalkingMinutes": null,
+      "verification": "passed: no confirmed route is presented while all surveyed edges remain unverified"
+    }
+  ]
+}

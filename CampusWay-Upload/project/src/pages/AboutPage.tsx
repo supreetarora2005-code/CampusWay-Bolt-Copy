@@ -12,12 +12,12 @@ const BENEFITS = [
   {
     icon: Clock,
     title: 'Save Time Every Day',
-    text: 'Find verified campus records from any device. More detailed building information can be added as it is checked.'
+    text: 'Find campus destinations from any device, with survey points clearly distinguished from field-verified locations.'
   },
   {
     icon: Users,
     title: 'Welcome for Visitors',
-    text: 'Visitors can review a location description, its coordinate precision and its published source before choosing it.'
+    text: 'Visitors can search canonical campus names and see when a location or walking connection still needs field confirmation.'
   },
   {
     icon: Accessibility,
@@ -27,7 +27,7 @@ const BENEFITS = [
   {
     icon: MapPinned,
     title: 'One Source of Truth',
-    text: 'Verified locations and their descriptions come from one shared campus directory.'
+    text: 'Aliases resolve to canonical campus destinations across search, the map, and the assistant.'
   },
 ];
 
@@ -49,10 +49,10 @@ export default function AboutPage() {
             <Target size={13} /> About the Project
           </span>
           <h1 className="mt-6 max-w-3xl font-display text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
-            Find Verified Locations Across Campus
+            Find Your Way Across RNSIT Campus
           </h1>
           <p className="mt-5 max-w-2xl leading-relaxed text-navy-100 sm:text-lg">
-            CampusWay is a campus directory and interactive map for RNSIT. Only locations with verified coordinates and a published source appear, and precise walking directions are enabled as routeable destinations are verified.
+            CampusWay is a campus directory and interactive map for RNSIT. Survey points and the recorded trace are shown for reference; walking directions will use only pedestrian connections confirmed in the field.
           </p>
         </div>
       </section>
@@ -68,7 +68,7 @@ export default function AboutPage() {
               a single, easy-to-use map and directory that works on any device.
             </p>
             <p className="mt-4 leading-relaxed text-navy-600">
-              CampusWay reads verified location records from the connected campus database. Approximate campus references are labeled clearly, and walking directions remain unavailable until precise building or entrance coordinates are verified.
+              CampusWay uses canonical campus names alongside the supplied GPS survey. The recorded trace is shown for reference only, not as a walking route; pedestrian connections must be field-verified before directions are enabled.
             </p>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
@@ -101,15 +101,15 @@ export default function AboutPage() {
             {[
               {
                 title: 'Interactive Campus Map',
-                text: 'OpenStreetMap tiles show verified campus coordinates; select a pin to see its description and source.'
+                text: 'A campus-only view plots surveyed locations and the recorded trace without relying on generic map tiles.'
               },
               {
                 title: 'Searchable Directory',
-                text: 'Search verified location records and filter them by active campus categories.'
+                text: 'Search canonical campus destinations and filter them by category.'
               },
               {
                 title: 'Route Planning',
-                text: 'Walking directions are requested from your location only for precise, verified, routeable destinations.'
+                text: 'Only field-verified pedestrian connections can produce a walking route; the supplied trace is for reference only.'
               },
             ].map((f) => (
               <div
