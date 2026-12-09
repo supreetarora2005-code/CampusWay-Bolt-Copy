@@ -154,8 +154,11 @@ if (originalTrackPoints.length !== traceCoordinates.length || originalTrackPoint
   throw new Error('GPX track cross-check failed: interpreted trace differs from original track samples');
 }
 const originalActivity = originalTrack.match(/<osmand:activity>([\s\S]*?)<\/osmand:activity>/)?.[1]?.trim();
-if (originalActivity && originalActivity.toLocaleLowerCase() !== summary.activity_metadata.toLocaleLowerCase()) {
-  throw new Error('GPX activity metadata differs from the interpreted survey summary');
+if (originalActivity && originalActivity.toLocaleLowerCase() !== summary.activity_metadata_original.toLocaleLowerCase()) {
+  throw new Error('Original GPX activity metadata differs from the recorded source metadata');
+}
+if (summary.activity_metadata !== 'user_reported_walking_pending_validation') {
+  throw new Error('The confirmed walking report must remain pending path-by-path validation');
 }
 if (
   graphDraft.nodes.length !== traceCoordinates.length ||
@@ -179,8 +182,9 @@ const traceEdges = traceCoordinates.slice(1).map((point, index) => ({
   from: trackNodes[index].id,
   to: trackNodes[index + 1].id,
   distanceMeters: Math.round(haversine(traceCoordinates[index], point) * 10) / 10,
-  status: 'survey_trace',
+  status: 'user_reported_walking_pending_validation',
   routingEligible: false,
+  validationRequired: ['gps_geometry', 'physical_walkability'],
   geometry: [traceCoordinates[index], point],
 }));
 
@@ -292,15 +296,22 @@ const graphData = {
   coordinateReferenceSystem: 'WGS84 / EPSG:4326',
   verificationPolicy: {
     activityMetadata: summary.activity_metadata,
+    originalActivityMetadata: summary.activity_metadata_original,
     warning: summary.activity_metadata_warning,
     pedestrianEdgesVerified: false,
-    instruction: 'Trace and snap candidates are visible for review only. Only verified_pedestrian_edge entries may be used by routing.',
+    instruction: 'The user-confirmed walking trace forms a provisional chain from every consecutive GPS sample. Validate each segment geometrically and for physical walkability before routing; only verified_pedestrian_edge entries may be used by routing.',
+  },
+  provisionalPedestrianNetwork: {
+    status: 'user_reported_walking_pending_validation',
+    sourceTrackPointCount: traceCoordinates.length,
+    edgeCount: traceEdges.length,
+    edges: traceEdges,
   },
   surveyTrace: {
     sampleCount: traceCoordinates.length,
     lengthMeters: Math.round(traceLengthM),
     coordinatesLatLon: traceCoordinates,
-    status: 'survey_trace',
+    status: 'user_reported_walking_pending_validation',
   },
   nodes: [...trackNodes, ...junctionNodes, ...locationNodes],
   surveyTraceEdges: traceEdges,
@@ -312,7 +323,7 @@ const graphData = {
     verifiedPedestrianComponentCount: trackNodes.length + junctionNodes.length + locationNodes.length,
     verifiedPedestrianEdgeCount: 0,
     unreachableLocationIds: locations.map((location) => location.id),
-    note: 'No GPS point or campus marker has been field-verified as a pedestrian junction or entrance; candidate proximity does not connect components.',
+    note: 'The provisional chain follows the recorded walking track sample-by-sample. It is not yet connected to campus locations; validate track geometry, junctions, entrances, and on-site walkability before enabling routing.',
   },
 };
 

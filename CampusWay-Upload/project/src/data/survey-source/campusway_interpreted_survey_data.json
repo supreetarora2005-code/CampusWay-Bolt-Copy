@@ -15,8 +15,9 @@
       "west": 77.5170428,
       "east": 77.5192547
     },
-    "activity_metadata": "car",
-    "activity_metadata_warning": "The GPX metadata says activity=car. The user reports this was a campus walk. Treat this as a metadata mismatch requiring human confirmation; do not reject or silently certify the track."
+    "activity_metadata": "user_reported_walking_pending_validation",
+    "activity_metadata_original": "car",
+    "activity_metadata_warning": "The recording app's activity=car label is incorrect; the user confirms the campus track was recorded on foot. Preserve all original samples and use their geometry as a provisional pedestrian network. Validate individual connections for GPS geometry and physical walkability before routing."
   },
   "raw_waypoints": [
     {
@@ -3466,8 +3467,8 @@
         77.5192114
       ]
     ],
-    "routing_status": "survey_trace_unverified",
-    "instruction": "Render as a survey trace for review. Do not claim it is a fully verified pedestrian network until topology and walkability are checked."
+    "routing_status": "user_reported_walking_pending_validation",
+    "instruction": "Use all original GPS samples to construct a provisional pedestrian network. Validate each connection's geometry and physical walkability before using it for routing."
   },
   "canonical_name_alias_groups": [
     {
@@ -3751,6 +3752,7 @@
     "route_algorithm": "Dijkstra or A* over validated graph edges",
     "separate_statuses": [
       "survey_trace",
+      "user_reported_walking_pending_validation",
       "candidate_connection",
       "verified_pedestrian_edge"
     ],

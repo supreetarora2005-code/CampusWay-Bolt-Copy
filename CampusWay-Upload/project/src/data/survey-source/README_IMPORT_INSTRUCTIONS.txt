@@ -16,7 +16,7 @@ OBSERVED
 - Timestamp range: 2026-12-09T08:31:45Z to 2026-12-09T09:35:02Z
 - Waypoints: 72 total.
 - Two points in the marker-only GPX are over 500 m from the campus cluster and excluded from campus candidate layer, but retained in source inventory.
-- Track metadata says activity=car although user reports walking; retain as metadata discrepancy.
+- Track metadata says activity=car, but the user confirms the recording was walking. Treat the label as incorrect metadata; classify the track as user_reported_walking_pending_validation and preserve all 716 original points.
 
 IMPORTANT LIMITATIONS
 1. The graph draft only connects consecutive GPS samples. It is NOT yet a verified graph of every pedestrian walkway.

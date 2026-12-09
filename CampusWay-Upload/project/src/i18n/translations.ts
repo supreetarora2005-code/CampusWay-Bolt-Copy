@@ -75,7 +75,7 @@ const T: Dict = {
   'step2.title': { en: 'See It on the Map', kn: 'ನಕ್ಷೆಯಲ್ಲಿ ನೋಡಿ', hi: 'मैप पर देखें' },
   'step2.text': { en: 'See surveyed destination points on the campus map; their entrance positions still need field review.', kn: 'ಕ್ಯಾಂಪಸ್ ನಕ್ಷೆಯಲ್ಲಿ ಸಮೀಕ್ಷಿತ ಸ್ಥಳಗಳನ್ನು ನೋಡಿ; ಅವುಗಳ ಪ್ರವೇಶ ಬಿಂದುಗಳನ್ನು ಇನ್ನೂ ಸ್ಥಳದಲ್ಲೇ ಪರಿಶೀಲಿಸಬೇಕಿದೆ.', hi: 'कैंपस मानचित्र पर सर्वे किए गए स्थान देखें; उनके प्रवेश बिंदुओं का अभी मैदानी सत्यापन बाकी है।' },
   'step3.title': { en: 'Get Walking Directions', kn: 'ನಡೆದು ಹೋಗುವ ದಿಕ್ಕುಗಳನ್ನು ಪಡೆಯಿರಿ', hi: 'पैदल दिशा-निर्देश पाएं' },
-  'step3.text': { en: 'Directions use only field-verified pedestrian paths. The supplied survey trace is not treated as a walking route.', kn: 'ದಿಕ್ಕುಗಳಿಗೆ ಸ್ಥಳದಲ್ಲೇ ಪರಿಶೀಲಿಸಿದ ಪಾದಚಾರಿ ಮಾರ್ಗಗಳನ್ನು ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ. ಒದಗಿಸಿದ ಸಮೀಕ್ಷಾ ಟ್ರ್ಯಾಕ್ ಅನ್ನು ನಡೆದು ಹೋಗುವ ಮಾರ್ಗವೆಂದು ಪರಿಗಣಿಸುವುದಿಲ್ಲ.', hi: 'दिशा-निर्देशों में केवल मैदानी रूप से सत्यापित पैदल रास्ते उपयोग होते हैं। दिए गए सर्वे ट्रैक को पैदल मार्ग नहीं माना जाता।' },
+  'step3.text': { en: 'The recorded walk is retained as a provisional path network. Each connection needs geometry and on-site walkability validation before directions use it.', kn: 'ದಾಖಲಿಸಿದ ನಡಿಗೆಯನ್ನು ತಾತ್ಕಾಲಿಕ ಮಾರ್ಗ ಜಾಲವಾಗಿ ಉಳಿಸಲಾಗಿದೆ. ದಿಕ್ಕುಗಳಲ್ಲಿ ಬಳಸುವ ಮೊದಲು ಪ್ರತಿಯೊಂದು ಸಂಪರ್ಕದ ಜ್ಯಾಮಿತಿ ಮತ್ತು ಸ್ಥಳದಲ್ಲಿನ ನಡೆದುಹೋಗುವ ಸಾಧ್ಯತೆಯನ್ನು ಪರಿಶೀಲಿಸಬೇಕು.', hi: 'रिकॉर्ड की गई पैदल यात्रा को अस्थायी पथ नेटवर्क के रूप में रखा गया है। दिशा-निर्देशों में उपयोग से पहले हर कनेक्शन की ज्यामिति और मौके पर पैदल चलने की संभावना जाँची जानी चाहिए।' },
 
   // Explore
   'explore.title': { en: 'Explore RNSIT Campus', kn: 'ಆರ್‌ಎನ್‌ಎಸ್‌ಐಟಿ ಕ್ಯಾಂಪಸ್ ಅನ್ವೇಷಿಸಿ', hi: 'आरएनएसआईटी कैंपस एक्सप्लोर करें' },
@@ -136,9 +136,9 @@ const T: Dict = {
     hi: 'आरएनएसआईटी जैसे बड़े कैंपस में भ्रम हो सकता है — विशेषकर प्रवेश और परीक्षा के दिनों में। कैंपसवे उस भ्रम को दूर करने के लिए बनाया गया है।',
   },
   'about.purposeText2': {
-    en: 'CampusWay uses canonical campus names alongside the supplied GPS survey. The recorded trace is shown for reference only, not as a walking route; pedestrian connections need field verification before directions are enabled.',
-    kn: 'ಕ್ಯಾಂಪಸ್‌ವೇ ಒದಗಿಸಿದ GPS ಸಮೀಕ್ಷೆಯೊಂದಿಗೆ ಪ್ರಮಾಣಿತ ಕ್ಯಾಂಪಸ್ ಹೆಸರುಗಳನ್ನು ಬಳಸುತ್ತದೆ. ದಾಖಲಾದ ಟ್ರ್ಯಾಕ್ ಉಲ್ಲೇಖಕ್ಕಾಗಿ ಮಾತ್ರ; ಅದನ್ನು ನಡೆದು ಹೋಗುವ ಮಾರ್ಗವೆಂದು ಪರಿಗಣಿಸುವುದಿಲ್ಲ. ದಿಕ್ಕುಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುವ ಮೊದಲು ಪಾದಚಾರಿ ಸಂಪರ್ಕಗಳನ್ನು ಸ್ಥಳದಲ್ಲೇ ಪರಿಶೀಲಿಸಬೇಕು.',
-    hi: 'कैंपसवे दिए गए GPS सर्वे के साथ मानक कैंपस नामों का उपयोग करता है। दर्ज ट्रैक केवल संदर्भ के लिए है, इसे पैदल मार्ग नहीं माना जाता; दिशा-निर्देश चालू करने से पहले पैदल संपर्कों का मैदानी सत्यापन आवश्यक है।',
+    en: 'CampusWay uses canonical campus names alongside the supplied GPS survey. The user-confirmed walking trace forms a provisional path network; each connection needs geometry and on-site walkability validation before directions can use it.',
+    kn: 'ಕ್ಯಾಂಪಸ್‌ವೇ ಒದಗಿಸಿದ GPS ಸಮೀಕ್ಷೆಯೊಂದಿಗೆ ಪ್ರಮಾಣಿತ ಕ್ಯಾಂಪಸ್ ಹೆಸರುಗಳನ್ನು ಬಳಸುತ್ತದೆ. ಬಳಕೆದಾರರು ದೃಢಪಡಿಸಿದ ನಡಿಗೆಯ ಟ್ರ್ಯಾಕ್ ತಾತ್ಕಾಲಿಕ ಮಾರ್ಗ ಜಾಲವಾಗಿದೆ; ದಿಕ್ಕುಗಳಲ್ಲಿ ಬಳಸುವ ಮೊದಲು ಪ್ರತಿಯೊಂದು ಸಂಪರ್ಕದ ಜ್ಯಾಮಿತಿ ಮತ್ತು ಸ್ಥಳದಲ್ಲಿನ ನಡೆದುಹೋಗುವ ಸಾಧ್ಯತೆಯನ್ನು ಪರಿಶೀಲಿಸಬೇಕು.',
+    hi: 'कैंपसवे दिए गए GPS सर्वे के साथ मानक कैंपस नामों का उपयोग करता है। उपयोगकर्ता द्वारा पुष्टि की गई पैदल यात्रा अस्थायी पथ नेटवर्क है; दिशा-निर्देशों में उपयोग से पहले हर कनेक्शन की ज्यामिति और मौके पर पैदल चलने की संभावना जाँची जानी चाहिए।',
   },
   'about.includes': { en: 'What CampusWay Includes', kn: 'ಕ್ಯಾಂಪಸ್‌ವೇ‌ನಲ್ಲಿ ಏನಿದೆ', hi: 'कैंपसवे में क्या शामिल है' },
   'about.includesSub': { en: 'Everything works together as one complete navigation experience.', kn: 'ಎಲ್ಲವೂ ಒಟ್ಟಿಗೆ ಸಂಪೂರ್ಣ ನ್ಯಾವಿಗೇಶನ್ ಅನುಭವವನ್ನು ನೀಡುತ್ತದೆ.', hi: 'सब कुछ मिलकर एक संपूर्ण नेविगेशन अनुभव बनाता है।' },

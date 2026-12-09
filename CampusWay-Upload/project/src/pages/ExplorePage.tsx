@@ -132,7 +132,7 @@ export default function ExplorePage() {
 
     const result = findCampusRoutes(`location:${origin.id}`, `location:${destination.id}`);
     if (!result.length) {
-      setRouteMessage('No verified walking route connects these locations yet. Surveyed paths are shown for reference, but still need on-site pedestrian verification.');
+      setRouteMessage('No validated walking route connects these locations yet. The recorded walk forms a provisional path network, but each connection still needs geometry and on-site walkability checks.');
       return;
     }
     setRoutes(result);
@@ -156,7 +156,7 @@ export default function ExplorePage() {
             <p className="text-sm font-semibold text-navy-800">Campus survey map</p>
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-navy-600" aria-label="Map legend">
               <span className="inline-flex items-center gap-2"><span className="size-2.5 rounded-full bg-teal-600" /> Surveyed place</span>
-              <span className="inline-flex items-center gap-2"><span className="h-0.5 w-5 border-t-2 border-dashed border-amber-600" /> Survey trace, not directions</span>
+              <span className="inline-flex items-center gap-2"><span className="h-0.5 w-5 border-t-2 border-dashed border-amber-600" /> Provisional walk network — pending checks</span>
             </div>
           </div>
 
@@ -176,9 +176,9 @@ export default function ExplorePage() {
           <div className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-navy-100 bg-white px-4 py-3">
             <label className="inline-flex items-center gap-2 text-sm text-navy-700">
               <input type="checkbox" checked={showTrace} onChange={(event) => setShowTrace(event.target.checked)} className="size-4 accent-amber-600" />
-              Show surveyed GPS trace
+              Show provisional walking network
             </label>
-            <p className="text-xs text-navy-500">The trace is preserved for review and is not a confirmed walkway.</p>
+            <p className="text-xs text-navy-500">This recorded walk forms a provisional path network; validate each connection's geometry and on-site walkability before routing.</p>
           </div>
 
           {destination && (
