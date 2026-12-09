@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import AiAssistant from '@/components/AiAssistant';
 import HomePage from '@/pages/HomePage';
 import ExplorePage from '@/pages/ExplorePage';
 import DirectoryPage from '@/pages/DirectoryPage';
@@ -49,6 +50,7 @@ export default function App() {
             </Routes>
           </main>
           <Footer />
+          <AiAssistant />
         </div>
       </BrowserRouter>
     </AuthProvider>

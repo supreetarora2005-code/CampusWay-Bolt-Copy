@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { ChevronRight, MapPin, MapPinOff, Search, SearchX } from 'lucide-react';
 import DirectoryEntryCard from '@/components/DirectoryEntryCard';
 import { useLanguage } from '@/i18n/LanguageContext';
+import { createCampusSearchPlaces, resolveCampusLocations } from '@/data/location-search';
 import {
   getCategoryName,
   getLocationDescription,
@@ -16,42 +17,32 @@ export default function DirectoryPage() {
   const categoryFilter = searchParams.get('category') ?? 'all';
   const { lang, t } = useLanguage();
   const { categories, locations, entries, isLoading, error } = useCampusDirectory();
+  const searchPlaces = useMemo(() => createCampusSearchPlaces(locations, entries), [locations, entries]);
+  const searchMatches = useMemo(() => resolveCampusLocations(query, searchPlaces), [query, searchPlaces]);
+  const matchingPlaceIds = useMemo(
+    () => new Set(searchMatches.map((match) => match.place.id)),
+    [searchMatches]
+  );
+  const filteredSurvey = searchMatches.filter((match) => match.place.kind === 'survey');
+  const aliasDestinations = Array.from(
+    new Set(searchMatches.flatMap((match) => match.resolvedDestination ? [match.resolvedDestination] : []))
+  );
 
   const filtered = useMemo(() => {
-    const normalizedQuery = query.trim().toLocaleLowerCase();
+    const hasQuery = Boolean(query.trim());
     return locations.filter((location) => {
       const matchesCategory = categoryFilter === 'all' || location.category.slug === categoryFilter;
-      const searchableText = [
-        location.name,
-        location.nameKn,
-        location.nameHi,
-        location.category.name,
-        ...Object.values(location.description),
-      ]
-        .filter(Boolean)
-        .join(' ')
-        .toLocaleLowerCase();
-      return matchesCategory && (!normalizedQuery || searchableText.includes(normalizedQuery));
+      return matchesCategory && (!hasQuery || matchingPlaceIds.has(`location:${location.id}`));
     });
-  }, [categoryFilter, locations, query]);
+  }, [categoryFilter, locations, matchingPlaceIds, query]);
 
   const filteredEntries = useMemo(() => {
-    const normalizedQuery = query.trim().toLocaleLowerCase();
+    const hasQuery = Boolean(query.trim());
     return entries.filter((entry) => {
       const matchesCategory = categoryFilter === 'all' || entry.category.slug === categoryFilter;
-      const searchableText = [
-        entry.name,
-        entry.nameKn,
-        entry.nameHi,
-        entry.category.name,
-        ...Object.values(entry.description),
-      ]
-        .filter(Boolean)
-        .join(' ')
-        .toLocaleLowerCase();
-      return matchesCategory && (!normalizedQuery || searchableText.includes(normalizedQuery));
+      return matchesCategory && (!hasQuery || matchingPlaceIds.has(`directory:${entry.id}`));
     });
-  }, [categoryFilter, entries, query]);
+  }, [categoryFilter, entries, matchingPlaceIds, query]);
 
   const updateFilters = (nextQuery: string, nextCategory: string) => {
     const next = new URLSearchParams(searchParams);
@@ -109,8 +100,13 @@ export default function DirectoryPage() {
         <p className="text-sm font-medium text-navy-500" role="status" aria-live="polite">
           {isLoading
             ? 'Loading campus directory…'
-            : `${filtered.length} mapped ${filtered.length === 1 ? 'location' : 'locations'} · ${filteredEntries.length} official ${filteredEntries.length === 1 ? 'listing' : 'listings'}`}
+            : `${filtered.length} mapped ${filtered.length === 1 ? 'location' : 'locations'} · ${filteredEntries.length} official ${filteredEntries.length === 1 ? 'listing' : 'listings'}${filteredSurvey.length ? ` · ${filteredSurvey.length} survey candidates` : ''}`}
         </p>
+        {query.trim() && aliasDestinations.length > 0 && (
+          <p className="mt-4 rounded-xl border border-teal-200 bg-teal-50 px-4 py-3 text-sm text-teal-900" role="status">
+            Search mapping: &quot;{query.trim()}&quot; → {aliasDestinations.join(', ')}. Survey matches remain marked as unverified review candidates.
+          </p>
+        )}
         {!isLoading && entries.length > 0 && (
           <div className="mt-4 flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-950">
             <MapPinOff size={18} className="mt-0.5 shrink-0" aria-hidden="true" />
@@ -125,7 +121,7 @@ export default function DirectoryPage() {
           </div>
         )}
 
-        {!isLoading && !error && filtered.length === 0 && filteredEntries.length === 0 ? (
+        {!isLoading && !error && filtered.length === 0 && filteredEntries.length === 0 && filteredSurvey.length === 0 ? (
           <div className="mt-8 flex flex-col items-center rounded-2xl border border-dashed border-navy-200 bg-navy-50/50 px-6 py-16 text-center">
             <SearchX size={36} className="text-navy-300" aria-hidden="true" />
             <p className="mt-4 text-base font-semibold text-navy-900">{t('dir.notFound.title')}</p>
@@ -174,6 +170,32 @@ export default function DirectoryPage() {
                     <DirectoryEntryCard key={entry.id} entry={entry} language={lang} />
                   ))}
                 </div>
+              </section>
+            )}
+
+            {filteredSurvey.length > 0 && (
+              <section className="mt-10" aria-labelledby="survey-review-heading">
+                <div className="mb-4">
+                  <h2 id="survey-review-heading" className="text-lg font-bold text-navy-900">Survey points awaiting review</h2>
+                  <p className="mt-1 text-sm leading-relaxed text-navy-600">These are original GPS waypoints, not verified entrances. They are excluded from turn-by-turn routing until reviewed.</p>
+                </div>
+                <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                  {filteredSurvey.map(({ place, matchedAlias, resolvedDestination }) => (
+                    <li key={place.id} className="rounded-2xl border border-amber-200 bg-amber-50/70 p-4">
+                      {matchedAlias && resolvedDestination && (
+                        <p className="text-xs font-semibold text-amber-900">&quot;{matchedAlias}&quot; → {resolvedDestination}</p>
+                      )}
+                      <p className="mt-1 text-sm font-semibold text-navy-900">{place.name}</p>
+                      <p className="mt-1 text-xs text-navy-600">{place.sourceDetails} · review candidate</p>
+                      <Link
+                        to={`/explore?surveyDestination=${encodeURIComponent(place.slug)}`}
+                        className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-teal-800 underline underline-offset-2 hover:text-teal-950"
+                      >
+                        Review point on map <ChevronRight size={13} aria-hidden="true" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               </section>
             )}
           </>
