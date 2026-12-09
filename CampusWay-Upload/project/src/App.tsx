@@ -15,6 +15,7 @@ import SignupPage from '@/auth/SignupPage';
 import ForgotPasswordPage from '@/auth/ForgotPasswordPage';
 import ResetPasswordPage from '@/auth/ResetPasswordPage';
 import ProfilePage from '@/auth/ProfilePage';
+import AuthCallbackPage from '@/auth/AuthCallbackPage';
 
 function ScrollToTopOnNavigation() {
   const { pathname } = useLocation();
@@ -41,6 +42,7 @@ export default function App() {
               <Route path="/location/:id" element={<LocationDetailsPage />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="/academic-hub" element={<AcademicHubPage />} />
+              <Route path="/auth/callback" element={<AuthCallbackPage />} />
               <Route path="/login" element={<LoginPage />} />
               <Route path="/signup" element={<SignupPage />} />
               <Route path="/forgot-password" element={<ForgotPasswordPage />} />

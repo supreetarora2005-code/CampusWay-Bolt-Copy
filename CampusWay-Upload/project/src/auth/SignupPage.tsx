@@ -40,7 +40,7 @@ export default function SignupPage() {
       password: values.password,
       options: {
         data: { full_name: values.fullName.trim() },
-        emailRedirectTo: `${window.location.origin}/login`,
+        emailRedirectTo: 'https://campus-way-henna.vercel.app/auth/callback',
       },
     });
     if (error) {
