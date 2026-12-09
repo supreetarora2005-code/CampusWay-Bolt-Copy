@@ -1,0 +1,270 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<gpx version="1.1" creator="OsmAnd 5.5.3" xmlns="http://www.topografix.com/GPX/1/1" xmlns:osmand="https://osmand.net/docs/technical/osmand-file-formats/osmand-gpx" xmlns:gpxtpx="https://www8.garmin.com/xmlschemas/TrackPointExtensionv1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 https://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Markers_2026-12-09</name>
+  </metadata>
+  <wpt lat="12.9027455" lon="77.519174">
+    <time>2026-12-09T09:34:54Z</time>
+    <name>Exit Main Gate</name>
+    <extensions>
+      <osmand:color>#73B825</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9026135" lon="77.5190927">
+    <time>2026-12-09T09:33:24Z</time>
+    <name>CPRD (1)</name>
+    <extensions>
+      <osmand:color>#2196F3</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9024868" lon="77.5190718">
+    <time>2026-12-09T09:31:24Z</time>
+    <name>CPRD</name>
+    <extensions>
+      <osmand:color>#AB47BC</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9022788" lon="77.5181511">
+    <time>2026-12-09T09:29:23Z</time>
+    <name>Gymnasium</name>
+    <extensions>
+      <osmand:color>#26A69A</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9023175" lon="77.5181565">
+    <time>2026-12-09T09:29:05Z</time>
+    <name>Department of Physical education and  sports</name>
+    <extensions>
+      <osmand:color>#FDD835</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9023829" lon="77.5180336">
+    <time>2026-12-09T09:28:40Z</time>
+    <name>Controller of Examination</name>
+    <extensions>
+      <osmand:color>#E53935</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9024439" lon="77.5174728">
+    <time>2026-12-09T09:24:29Z</time>
+    <name>Girls Hostel</name>
+    <extensions>
+      <osmand:color>#FF9800</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9024563" lon="77.5177216">
+    <time>2026-12-09T09:21:54Z</time>
+    <name>ECE department and VLSI design and tech.</name>
+    <extensions>
+      <osmand:color>#73B825</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9025378" lon="77.5183952">
+    <time>2026-12-09T09:20:06Z</time>
+    <name>Washroom (common)</name>
+    <extensions>
+      <osmand:color>#2196F3</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9022925" lon="77.5184927">
+    <time>2026-12-09T09:18:53Z</time>
+    <name>Canara Bank (1)</name>
+    <extensions>
+      <osmand:color>#AB47BC</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9022563" lon="77.5186278">
+    <time>2026-12-09T09:18:20Z</time>
+    <name>ADMINISTRATIVE Block</name>
+    <extensions>
+      <osmand:color>#26A69A</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9021213" lon="77.5190228">
+    <time>2026-12-09T09:16:42Z</time>
+    <name>Canara Bank</name>
+    <extensions>
+      <osmand:color>#FDD835</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9020518" lon="77.5185393">
+    <time>2026-12-09T09:14:50Z</time>
+    <name>Gallery</name>
+    <extensions>
+      <osmand:color>#E53935</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.902035" lon="77.517883">
+    <time>2026-12-09T09:12:23Z</time>
+    <name>IT block and Department of MCA</name>
+    <extensions>
+      <osmand:color>#FF9800</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9018357" lon="77.5179202">
+    <time>2026-12-09T09:11:23Z</time>
+    <name>Cse New Block</name>
+    <extensions>
+      <osmand:color>#73B825</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9019092" lon="77.5172001">
+    <time>2026-12-09T09:09:34Z</time>
+    <name>Boys Hostel</name>
+    <extensions>
+      <osmand:color>#2196F3</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9010315" lon="77.5171107">
+    <time>2026-12-09T09:05:04Z</time>
+    <name>RNS First Grade College</name>
+    <extensions>
+      <osmand:color>#AB47BC</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9014126" lon="77.5172735">
+    <time>2026-12-09T09:03:23Z</time>
+    <name>Department of BBA</name>
+    <extensions>
+      <osmand:color>#26A69A</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9017105" lon="77.5175863">
+    <time>2026-12-09T09:01:37Z</time>
+    <name>Civil and AIML Department</name>
+    <extensions>
+      <osmand:color>#FDD835</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9014263" lon="77.5175799">
+    <time>2026-12-09T09:00:01Z</time>
+    <name>Department of Cyber Security and School of Architecture</name>
+    <extensions>
+      <osmand:color>#E53935</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.901084" lon="77.5174559">
+    <time>2026-12-09T08:56:37Z</time>
+    <name>Department of BCA</name>
+    <extensions>
+      <osmand:color>#FF9800</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9009544" lon="77.5182597">
+    <time>2026-12-09T08:52:53Z</time>
+    <name>RN Shetty Statue</name>
+    <extensions>
+      <osmand:color>#73B825</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9005217" lon="77.518166">
+    <time>2026-12-09T08:52:24Z</time>
+    <name>Mini Auditorium</name>
+    <extensions>
+      <osmand:color>#2196F3</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9006608" lon="77.5179429">
+    <time>2026-12-09T08:52:13Z</time>
+    <name>Canteen</name>
+    <extensions>
+      <osmand:color>#AB47BC</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.900789" lon="77.5176981">
+    <time>2026-12-09T08:51:14Z</time>
+    <name>Near 23rd Cross Road (Channasandra), Bengaluru</name>
+    <extensions>
+      <osmand:color>#26A69A</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9003054" lon="77.5176001">
+    <time>2026-12-09T08:49:37Z</time>
+    <name>Centre Of excellence</name>
+    <extensions>
+      <osmand:color>#FDD835</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9002601" lon="77.5171079">
+    <time>2026-12-09T08:46:36Z</time>
+    <name>RNS international School</name>
+    <extensions>
+      <osmand:color>#E53935</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.8996246" lon="77.5169605">
+    <time>2026-12-09T08:44:53Z</time>
+    <name>C Ground</name>
+    <extensions>
+      <osmand:color>#FF9800</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9000231" lon="77.5183735">
+    <time>2026-12-09T08:41:39Z</time>
+    <name>Shiva Temple</name>
+    <extensions>
+      <osmand:color>#73B825</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.8999364" lon="77.5185896">
+    <time>2026-12-09T08:41:22Z</time>
+    <name>Parking</name>
+    <extensions>
+      <osmand:color>#2196F3</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9003552" lon="77.518678">
+    <time>2026-12-09T08:39:12Z</time>
+    <name>23rd Cross Road (Channasandra), Bengaluru</name>
+    <extensions>
+      <osmand:color>#AB47BC</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9010325" lon="77.5189504">
+    <time>2026-12-09T08:37:12Z</time>
+    <name>23rd Cross Road (Channasandra), Bengaluru</name>
+    <extensions>
+      <osmand:color>#26A69A</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9016092" lon="77.5190776">
+    <time>2026-12-09T08:34:57Z</time>
+    <name>23rd Cross Road (Channasandra), Bengaluru</name>
+    <extensions>
+      <osmand:color>#FDD835</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9020116" lon="77.5193282">
+    <time>2026-12-09T08:33:09Z</time>
+    <name>23rd Cross Road (Channasandra), Bengaluru</name>
+    <extensions>
+      <osmand:color>#E53935</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9025698" lon="77.5192577">
+    <time>2026-12-09T08:32:25Z</time>
+    <name>Student Activity centre</name>
+    <extensions>
+      <osmand:color>#FF9800</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9797888" lon="77.5943999">
+    <time>2026-12-09T08:29:51Z</time>
+    <name>Near Doctor B R Ambedkar Veedhi, Bengaluru</name>
+    <extensions>
+      <osmand:color>#73B825</osmand:color>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9767965" lon="77.5900787">
+    <time>2026-12-09T08:26:37Z</time>
+    <name>Bengaluru</name>
+    <extensions>
+      <osmand:color>#2196F3</osmand:color>
+    </extensions>
+  </wpt>
+  <extensions>
+    <osmand:points_groups>
+      <group name="" color="#73B825" />
+    </osmand:points_groups>
+  </extensions>
+</gpx>

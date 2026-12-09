@@ -1,0 +1,5783 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<gpx version="1.1" creator="OsmAndRouterV2" xmlns="http://www.topografix.com/GPX/1/1" xmlns:osmand="https://osmand.net/docs/technical/osmand-file-formats/osmand-gpx" xmlns:gpxtpx="https://www8.garmin.com/xmlschemas/TrackPointExtensionv1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 https://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>DOC-20261209-WA0010.bin</name>
+    <time>2026-12-09T09:35:02Z</time>
+    <extensions>
+      <osmand:activity>car</osmand:activity>
+    </extensions>
+  </metadata>
+  <wpt lat="12.9027352" lon="77.5192662">
+    <time>2026-12-09T10:07:21Z</time>
+    <name>Main Gate</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9020518" lon="77.5193468">
+    <time>2026-12-09T10:10:14Z</time>
+    <name>Basketball court</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9016531" lon="77.5190929">
+    <time>2026-12-09T10:10:40Z</time>
+    <name>Mechanical Block</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9011141" lon="77.5189075">
+    <time>2026-12-09T10:10:59Z</time>
+    <name>MBA block</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9003738" lon="77.5186741">
+    <time>2026-12-09T10:11:22Z</time>
+    <name>PU College</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9002003" lon="77.5186325">
+    <time>2026-12-09T10:11:39Z</time>
+    <name>Parking Area</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9001184" lon="77.518394">
+    <time>2026-12-09T10:12:10Z</time>
+    <name>Shiva Temple</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9005599" lon="77.5182455">
+    <time>2026-12-09T10:12:37Z</time>
+    <name>Dr. R.N. Shetty Auditorium</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.8996674" lon="77.5169868">
+    <time>2026-12-09T10:13:11Z</time>
+    <name>C Ground</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9002073" lon="77.5172393">
+    <time>2026-12-09T10:13:32Z</time>
+    <name>RN Shetty International School</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9002367" lon="77.5175675">
+    <time>2026-12-09T10:13:57Z</time>
+    <name>Centre of Excellence</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9007635" lon="77.517684">
+    <time>2026-12-09T10:14:43Z</time>
+    <name>Library</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9006163" lon="77.5179124">
+    <time>2026-12-09T10:14:55Z</time>
+    <name>Canteen</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9006451" lon="77.5177762">
+    <time>2026-12-09T10:15:25Z</time>
+    <name>Mini Auditorium</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9008485" lon="77.5181997">
+    <time>2026-12-09T10:15:38Z</time>
+    <name>RN Shetty Statue</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9010539" lon="77.5174581">
+    <time>2026-12-09T10:17:00Z</time>
+    <name>Department of BCA</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9014003" lon="77.5175868">
+    <time>2026-12-09T10:17:14Z</time>
+    <name>Department of Cyber Security and Architecture Block</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9016229" lon="77.5175828">
+    <time>2026-12-09T10:17:49Z</time>
+    <name>Civil and AIML block</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9010039" lon="77.5171097">
+    <time>2026-12-09T10:18:14Z</time>
+    <name>First Grade College</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9018213" lon="77.517165">
+    <time>2026-12-09T10:18:36Z</time>
+    <name>Boys Hostel</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9017696" lon="77.5179008">
+    <time>2026-12-09T10:18:50Z</time>
+    <name>New CSE block</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9020116" lon="77.5178812">
+    <time>2026-12-09T10:19:30Z</time>
+    <name>IT Block and Department of MCA</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9019873" lon="77.5185273">
+    <time>2026-12-09T10:20:15Z</time>
+    <name>Gallery Area</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9020541" lon="77.5190089">
+    <time>2026-12-09T10:20:40Z</time>
+    <name>Canara Bank</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.902196" lon="77.518621">
+    <time>2026-12-09T10:20:56Z</time>
+    <name>Administrative Block</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9022613" lon="77.5185006">
+    <time>2026-12-09T10:21:32Z</time>
+    <name>Canara Bank.</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9023515" lon="77.5181697">
+    <time>2026-12-09T10:22:05Z</time>
+    <name>Department of Physical education and sports</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9023076" lon="77.5181509">
+    <time>2026-12-09T10:22:29Z</time>
+    <name>Gymnasium</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9024337" lon="77.5180381">
+    <time>2026-12-09T10:22:41Z</time>
+    <name>Controller of Examination</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.902476" lon="77.5174044">
+    <time>2026-12-09T10:24:55Z</time>
+    <name>Girls Hostel</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9025772" lon="77.5184007">
+    <time>2026-12-09T10:25:18Z</time>
+    <name>Washroom(common)</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9026339" lon="77.5191113">
+    <time>2026-12-09T10:25:54Z</time>
+    <name>CPRD</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9027561" lon="77.5192077">
+    <time>2026-12-09T10:26:16Z</time>
+    <name>Exit (Main Gate)</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.902585" lon="77.5192603">
+    <time>2026-12-09T10:36:02Z</time>
+    <name>Student Activity centre</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <wpt lat="12.9024484" lon="77.5177236">
+    <time>2026-12-09T10:36:59Z</time>
+    <name>ECE department and VLSI design and tech.</name>
+    <extensions>
+      <osmand:color>#B4D00D0D</osmand:color>
+      <osmand:background>circle</osmand:background>
+      <osmand:icon>special_star</osmand:icon>
+    </extensions>
+  </wpt>
+  <trk>
+    <name>DOC-20261209-WA0010.bin-copy</name>
+    <trkseg>
+      <trkpt lat="12.9023886" lon="77.5191475">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:31:45Z</time>
+        <hdop>11</hdop>
+      </trkpt>
+      <trkpt lat="12.9023006" lon="77.5192251">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:31:51Z</time>
+        <hdop>12.1</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022874" lon="77.5192136">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:31:56Z</time>
+        <hdop>4.7</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022716" lon="77.5191763">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:32:01Z</time>
+        <hdop>4.3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022383" lon="77.5191465">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:32:06Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022161" lon="77.5191592">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:32:12Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022017" lon="77.5191924">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:32:17Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902195" lon="77.5192059">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:32:23Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9021906" lon="77.5192182">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:32:29Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9021828" lon="77.5192298">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:32:34Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021632" lon="77.5192238">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:32:40Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021297" lon="77.5192224">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:32:45Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020976" lon="77.5192263">
+        <ele>860.3</ele>
+        <time>2026-12-09T08:32:51Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020623" lon="77.5192171">
+        <ele>859.2</ele>
+        <time>2026-12-09T08:32:56Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020488" lon="77.5192233">
+        <ele>859.2</ele>
+        <time>2026-12-09T08:33:01Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020431" lon="77.5192403">
+        <ele>859.2</ele>
+        <time>2026-12-09T08:33:06Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020304" lon="77.5192547">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:33:11Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020065" lon="77.5192492">
+        <ele>859.2</ele>
+        <time>2026-12-09T08:33:17Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019993" lon="77.5192487">
+        <ele>859.5</ele>
+        <time>2026-12-09T08:33:22Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019981" lon="77.5192495">
+        <ele>859.2</ele>
+        <time>2026-12-09T08:33:28Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9019963" lon="77.5192506">
+        <ele>859.2</ele>
+        <time>2026-12-09T08:33:33Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9019955" lon="77.5192502">
+        <ele>859.5</ele>
+        <time>2026-12-09T08:33:38Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9019852" lon="77.5192424">
+        <ele>859.2</ele>
+        <time>2026-12-09T08:33:43Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019566" lon="77.519191">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:33:48Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019274" lon="77.5191412">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:33:54Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019056" lon="77.5190938">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:33:59Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9018707" lon="77.5190653">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:34:04Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9018353" lon="77.5190476">
+        <ele>859.4</ele>
+        <time>2026-12-09T08:34:10Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9018012" lon="77.5190389">
+        <ele>859.4</ele>
+        <time>2026-12-09T08:34:15Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9017609" lon="77.5190414">
+        <ele>859.4</ele>
+        <time>2026-12-09T08:34:20Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9017121" lon="77.5190408">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:34:26Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9016637" lon="77.5190417">
+        <ele>858.1</ele>
+        <time>2026-12-09T08:34:31Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9016299" lon="77.5190353">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:34:36Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9016131" lon="77.519035">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:34:41Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9016086" lon="77.5190291">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:34:46Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901592" lon="77.5190363">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:34:52Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015699" lon="77.5190513">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:34:57Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901569" lon="77.5190564">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:35:03Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015724" lon="77.5190528">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:35:08Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015735" lon="77.51905">
+        <ele>858.1</ele>
+        <time>2026-12-09T08:35:13Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015742" lon="77.5190486">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:35:18Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015761" lon="77.5190538">
+        <ele>858.1</ele>
+        <time>2026-12-09T08:35:23Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015718" lon="77.5190527">
+        <ele>858.1</ele>
+        <time>2026-12-09T08:35:29Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015714" lon="77.5190527">
+        <ele>858.1</ele>
+        <time>2026-12-09T08:35:34Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015722" lon="77.5190534">
+        <ele>861</ele>
+        <time>2026-12-09T08:35:40Z</time>
+        <hdop>3.2</hdop>
+      </trkpt>
+      <trkpt lat="12.9015577" lon="77.5190505">
+        <ele>859.9</ele>
+        <time>2026-12-09T08:35:45Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9015123" lon="77.5190305">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:35:51Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9014454" lon="77.5190155">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:35:56Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9014189" lon="77.5190086">
+        <ele>859.9</ele>
+        <time>2026-12-09T08:36:01Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9014105" lon="77.5190106">
+        <ele>859.9</ele>
+        <time>2026-12-09T08:36:06Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9014144" lon="77.5190101">
+        <ele>863.7</ele>
+        <time>2026-12-09T08:36:11Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9014012" lon="77.5190046">
+        <ele>863.7</ele>
+        <time>2026-12-09T08:36:16Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013583" lon="77.5189624">
+        <ele>859.9</ele>
+        <time>2026-12-09T08:36:22Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013163" lon="77.5189375">
+        <ele>859.9</ele>
+        <time>2026-12-09T08:36:28Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012763" lon="77.5189402">
+        <ele>859.9</ele>
+        <time>2026-12-09T08:36:33Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012388" lon="77.5189362">
+        <ele>859.9</ele>
+        <time>2026-12-09T08:36:38Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012104" lon="77.518937">
+        <ele>859.9</ele>
+        <time>2026-12-09T08:36:43Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9011716" lon="77.5189235">
+        <ele>859.9</ele>
+        <time>2026-12-09T08:36:49Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.90113" lon="77.518918">
+        <ele>859.9</ele>
+        <time>2026-12-09T08:36:54Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010886" lon="77.5189135">
+        <ele>856.9</ele>
+        <time>2026-12-09T08:36:59Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010534" lon="77.5189092">
+        <ele>856.9</ele>
+        <time>2026-12-09T08:37:04Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010211" lon="77.5189029">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:37:09Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009924" lon="77.5189107">
+        <ele>859</ele>
+        <time>2026-12-09T08:37:15Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009907" lon="77.5189068">
+        <ele>859</ele>
+        <time>2026-12-09T08:37:21Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009923" lon="77.518905">
+        <ele>856.8</ele>
+        <time>2026-12-09T08:37:27Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9009831" lon="77.5189033">
+        <ele>858.5</ele>
+        <time>2026-12-09T08:37:32Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900955" lon="77.5188973">
+        <ele>858.5</ele>
+        <time>2026-12-09T08:37:37Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009126" lon="77.5188887">
+        <ele>858.6</ele>
+        <time>2026-12-09T08:37:43Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008806" lon="77.5188659">
+        <ele>859</ele>
+        <time>2026-12-09T08:37:48Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008479" lon="77.5188435">
+        <ele>856.8</ele>
+        <time>2026-12-09T08:37:53Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008106" lon="77.5188279">
+        <ele>863.7</ele>
+        <time>2026-12-09T08:37:59Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007776" lon="77.5188082">
+        <ele>863.7</ele>
+        <time>2026-12-09T08:38:04Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007365" lon="77.5187919">
+        <ele>864.2</ele>
+        <time>2026-12-09T08:38:10Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007051" lon="77.51879">
+        <ele>865.9</ele>
+        <time>2026-12-09T08:38:15Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9006798" lon="77.5187997">
+        <ele>864.4</ele>
+        <time>2026-12-09T08:38:20Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900664" lon="77.5187752">
+        <ele>864.4</ele>
+        <time>2026-12-09T08:38:26Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9006363" lon="77.5187557">
+        <ele>865.9</ele>
+        <time>2026-12-09T08:38:31Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9006001" lon="77.5187309">
+        <ele>865.9</ele>
+        <time>2026-12-09T08:38:36Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9005632" lon="77.5187282">
+        <ele>858.7</ele>
+        <time>2026-12-09T08:38:41Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9005331" lon="77.518722">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:38:47Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9004959" lon="77.5187101">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:38:52Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9004578" lon="77.5186987">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:38:58Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900419" lon="77.5186795">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:39:03Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9003836" lon="77.5186745">
+        <ele>860.1</ele>
+        <time>2026-12-09T08:39:09Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9003869" lon="77.5186706">
+        <ele>858.7</ele>
+        <time>2026-12-09T08:39:14Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9003882" lon="77.5186697">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:39:20Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9003876" lon="77.5186702">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:39:27Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9003671" lon="77.5186773">
+        <ele>858.7</ele>
+        <time>2026-12-09T08:39:32Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9003647" lon="77.5186808">
+        <ele>858.7</ele>
+        <time>2026-12-09T08:39:37Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9003636" lon="77.5186815">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:39:42Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9003534" lon="77.5186744">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:39:48Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9003191" lon="77.5186447">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:39:53Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9003014" lon="77.5186256">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:39:59Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9003053" lon="77.5186205">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:40:04Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9003059" lon="77.5186195">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:40:09Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9003062" lon="77.5186192">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:40:14Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9003061" lon="77.5186185">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:40:19Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9003059" lon="77.5186181">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:40:24Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9003055" lon="77.5186178">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:40:30Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9002642" lon="77.5186161">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:40:35Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9002215" lon="77.5186138">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:40:40Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9001932" lon="77.518615">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:40:46Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9001604" lon="77.5186137">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:40:51Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9001295" lon="77.5186001">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:40:56Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000957" lon="77.5185843">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:41:01Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000631" lon="77.5185735">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:41:06Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000417" lon="77.5185713">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:41:11Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900037" lon="77.5185738">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:41:16Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000355" lon="77.518574">
+        <ele>858.9</ele>
+        <time>2026-12-09T08:41:21Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000335" lon="77.5185751">
+        <ele>859.9</ele>
+        <time>2026-12-09T08:41:27Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000361" lon="77.5185752">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:41:33Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9000335" lon="77.5185752">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:41:39Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9000324" lon="77.5185759">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:41:44Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9000235" lon="77.5185689">
+        <ele>859.1</ele>
+        <time>2026-12-09T08:41:49Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8999857" lon="77.5185604">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:41:55Z</time>
+        <hdop>4.2</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8999575" lon="77.5185571">
+        <ele>859.9</ele>
+        <time>2026-12-09T08:42:00Z</time>
+        <hdop>4</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8999177" lon="77.5185216">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:42:05Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8998913" lon="77.5184926">
+        <ele>858.8</ele>
+        <time>2026-12-09T08:42:10Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8998548" lon="77.5184784">
+        <ele>859.1</ele>
+        <time>2026-12-09T08:42:16Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8998245" lon="77.5184649">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:42:21Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.899794" lon="77.5184445">
+        <ele>859.4</ele>
+        <time>2026-12-09T08:42:26Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8997857" lon="77.5184492">
+        <ele>859.4</ele>
+        <time>2026-12-09T08:42:31Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.899781" lon="77.5184361">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:42:37Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8997893" lon="77.5183998">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:42:42Z</time>
+        <hdop>4.1</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8997952" lon="77.5183565">
+        <ele>859.1</ele>
+        <time>2026-12-09T08:42:47Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8998107" lon="77.5183196">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:42:52Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8998191" lon="77.5182795">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:42:57Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8998227" lon="77.5182451">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:43:03Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8998315" lon="77.5182068">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:43:08Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8998423" lon="77.5181804">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:43:13Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8998572" lon="77.5181465">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:43:19Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8998612" lon="77.5181029">
+        <ele>859.3</ele>
+        <time>2026-12-09T08:43:24Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8998746" lon="77.5180675">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:43:29Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8998752" lon="77.5180301">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:43:34Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.899884" lon="77.5179975">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:43:39Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8999095" lon="77.5179558">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:43:45Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.899921" lon="77.517912">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:43:50Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8999392" lon="77.5178663">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:43:55Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8999553" lon="77.5178194">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:44:00Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8999685" lon="77.5177769">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:44:06Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.899978" lon="77.5177358">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:44:11Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8999814" lon="77.5176883">
+        <ele>851.5</ele>
+        <time>2026-12-09T08:44:16Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.899965" lon="77.5176354">
+        <ele>852.7</ele>
+        <time>2026-12-09T08:44:21Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.899981" lon="77.5175842">
+        <ele>852.7</ele>
+        <time>2026-12-09T08:44:26Z</time>
+        <hdop>4</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8999929" lon="77.5175402">
+        <ele>852.7</ele>
+        <time>2026-12-09T08:44:31Z</time>
+        <hdop>3.9</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000052" lon="77.5174903">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:44:37Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000109" lon="77.517455">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:44:42Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000176" lon="77.5174174">
+        <ele>852.7</ele>
+        <time>2026-12-09T08:44:48Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000141" lon="77.517379">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:44:53Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000055" lon="77.5173674">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:44:58Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000073" lon="77.517368">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:45:03Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000084" lon="77.5173704">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:45:08Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900009" lon="77.5173721">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:45:13Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000106" lon="77.517374">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:45:18Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000094" lon="77.517375">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:45:23Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8999926" lon="77.5173268">
+        <ele>849.7</ele>
+        <time>2026-12-09T08:45:29Z</time>
+        <hdop>3.9</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8999962" lon="77.5172538">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:45:34Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000002" lon="77.5172403">
+        <ele>849.7</ele>
+        <time>2026-12-09T08:45:40Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000062" lon="77.5172435">
+        <ele>842.4</ele>
+        <time>2026-12-09T08:45:46Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000074" lon="77.5172424">
+        <ele>842.4</ele>
+        <time>2026-12-09T08:45:51Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000074" lon="77.5172421">
+        <ele>845.6</ele>
+        <time>2026-12-09T08:45:56Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900006" lon="77.5172428">
+        <ele>852.7</ele>
+        <time>2026-12-09T08:46:01Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000059" lon="77.5172421">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:46:06Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900008" lon="77.517244">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:46:11Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000091" lon="77.5172419">
+        <ele>845.6</ele>
+        <time>2026-12-09T08:46:17Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000091" lon="77.5172406">
+        <ele>845.2</ele>
+        <time>2026-12-09T08:46:23Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900009" lon="77.5172397">
+        <ele>845.6</ele>
+        <time>2026-12-09T08:46:28Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9000089" lon="77.5172382">
+        <ele>845.6</ele>
+        <time>2026-12-09T08:46:33Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9000069" lon="77.5172433">
+        <ele>845.6</ele>
+        <time>2026-12-09T08:46:39Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000079" lon="77.5172428">
+        <ele>845.6</ele>
+        <time>2026-12-09T08:46:44Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900005" lon="77.5172438">
+        <ele>845.6</ele>
+        <time>2026-12-09T08:46:49Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8999885" lon="77.5171788">
+        <ele>845.2</ele>
+        <time>2026-12-09T08:46:54Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.8999813" lon="77.517131">
+        <ele>845.2</ele>
+        <time>2026-12-09T08:47:00Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000112" lon="77.5171142">
+        <ele>845</ele>
+        <time>2026-12-09T08:47:05Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000126" lon="77.5171115">
+        <ele>845.6</ele>
+        <time>2026-12-09T08:47:11Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000257" lon="77.5171092">
+        <ele>845.6</ele>
+        <time>2026-12-09T08:47:17Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000425" lon="77.517119">
+        <ele>845.6</ele>
+        <time>2026-12-09T08:47:22Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000643" lon="77.5171505">
+        <ele>845.1</ele>
+        <time>2026-12-09T08:47:27Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000697" lon="77.5171804">
+        <ele>845.1</ele>
+        <time>2026-12-09T08:47:32Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000813" lon="77.5172098">
+        <ele>845.6</ele>
+        <time>2026-12-09T08:47:37Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000704" lon="77.5172468">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:47:42Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9000795" lon="77.5172747">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:47:47Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9001023" lon="77.5173057">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:47:53Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9001396" lon="77.5173165">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:47:58Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9001765" lon="77.517321">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:48:03Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9002315" lon="77.5173333">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:48:09Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9002726" lon="77.5173573">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:48:14Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9003227" lon="77.5173596">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:48:19Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9003773" lon="77.5173633">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:48:24Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9004234" lon="77.5173613">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:48:29Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9004657" lon="77.5173731">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:48:34Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900499" lon="77.5173967">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:48:39Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9005395" lon="77.5174164">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:48:44Z</time>
+        <hdop>3.9</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9005788" lon="77.5174431">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:48:50Z</time>
+        <hdop>4</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9005797" lon="77.5174666">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:48:55Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9005785" lon="77.5174727">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:49:01Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9005757" lon="77.5174808">
+        <ele>850</ele>
+        <time>2026-12-09T08:49:06Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9005745" lon="77.5174856">
+        <ele>850.3</ele>
+        <time>2026-12-09T08:49:11Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9005711" lon="77.5174882">
+        <ele>851.5</ele>
+        <time>2026-12-09T08:49:17Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9005696" lon="77.5174885">
+        <ele>852.7</ele>
+        <time>2026-12-09T08:49:22Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9005689" lon="77.5174891">
+        <ele>852.7</ele>
+        <time>2026-12-09T08:49:27Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9005709" lon="77.5174911">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:49:32Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9005745" lon="77.517493">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:49:37Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9005784" lon="77.5174951">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:49:42Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9006252" lon="77.5175109">
+        <ele>850.3</ele>
+        <time>2026-12-09T08:49:48Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9006768" lon="77.5175184">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:49:53Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007201" lon="77.5175342">
+        <ele>849.7</ele>
+        <time>2026-12-09T08:49:58Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007615" lon="77.5175358">
+        <ele>850.3</ele>
+        <time>2026-12-09T08:50:03Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008003" lon="77.5175667">
+        <ele>850.3</ele>
+        <time>2026-12-09T08:50:09Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900831" lon="77.5175835">
+        <ele>852.7</ele>
+        <time>2026-12-09T08:50:14Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900845" lon="77.5175791">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:50:19Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008412" lon="77.5175821">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:50:24Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008428" lon="77.5175816">
+        <ele>850.7</ele>
+        <time>2026-12-09T08:50:30Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008464" lon="77.5175905">
+        <ele>851.5</ele>
+        <time>2026-12-09T08:50:35Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008678" lon="77.5176078">
+        <ele>850</ele>
+        <time>2026-12-09T08:50:40Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900877" lon="77.5176337">
+        <ele>851.5</ele>
+        <time>2026-12-09T08:50:45Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008857" lon="77.5176725">
+        <ele>851.5</ele>
+        <time>2026-12-09T08:50:50Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900873" lon="77.5177183">
+        <ele>853</ele>
+        <time>2026-12-09T08:50:56Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008643" lon="77.5177489">
+        <ele>853</ele>
+        <time>2026-12-09T08:51:01Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008628" lon="77.5177686">
+        <ele>853</ele>
+        <time>2026-12-09T08:51:06Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008575" lon="77.5178057">
+        <ele>853</ele>
+        <time>2026-12-09T08:51:12Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008586" lon="77.5178429">
+        <ele>853</ele>
+        <time>2026-12-09T08:51:17Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008369" lon="77.5178736">
+        <ele>853</ele>
+        <time>2026-12-09T08:51:23Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008195" lon="77.5178991">
+        <ele>853</ele>
+        <time>2026-12-09T08:51:28Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007999" lon="77.5179212">
+        <ele>853</ele>
+        <time>2026-12-09T08:51:34Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007827" lon="77.5179546">
+        <ele>853.2</ele>
+        <time>2026-12-09T08:51:39Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900768" lon="77.5179808">
+        <ele>853.2</ele>
+        <time>2026-12-09T08:51:44Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007627" lon="77.5180188">
+        <ele>853.5</ele>
+        <time>2026-12-09T08:51:50Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007638" lon="77.5180614">
+        <ele>853.6</ele>
+        <time>2026-12-09T08:51:55Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007574" lon="77.5180885">
+        <ele>854.2</ele>
+        <time>2026-12-09T08:52:00Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007473" lon="77.5180962">
+        <ele>854</ele>
+        <time>2026-12-09T08:52:06Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900739" lon="77.518097">
+        <ele>854</ele>
+        <time>2026-12-09T08:52:11Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007396" lon="77.5180972">
+        <ele>854.2</ele>
+        <time>2026-12-09T08:52:16Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007382" lon="77.5180974">
+        <ele>854</ele>
+        <time>2026-12-09T08:52:21Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007359" lon="77.5180973">
+        <ele>856.1</ele>
+        <time>2026-12-09T08:52:27Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9007364" lon="77.5180979">
+        <ele>854.2</ele>
+        <time>2026-12-09T08:52:32Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9007372" lon="77.5180974">
+        <ele>854.2</ele>
+        <time>2026-12-09T08:52:37Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9007366" lon="77.5180974">
+        <ele>855.9</ele>
+        <time>2026-12-09T08:52:42Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9007372" lon="77.5180973">
+        <ele>855.9</ele>
+        <time>2026-12-09T08:52:47Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9007383" lon="77.5180973">
+        <ele>853.5</ele>
+        <time>2026-12-09T08:52:52Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9007382" lon="77.5180974">
+        <ele>853.5</ele>
+        <time>2026-12-09T08:52:58Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007387" lon="77.5180963">
+        <ele>854</ele>
+        <time>2026-12-09T08:53:03Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007267" lon="77.5181302">
+        <ele>854</ele>
+        <time>2026-12-09T08:53:09Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007138" lon="77.5181713">
+        <ele>854</ele>
+        <time>2026-12-09T08:53:14Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9006977" lon="77.5181813">
+        <ele>854</ele>
+        <time>2026-12-09T08:53:20Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9006964" lon="77.5181835">
+        <ele>854</ele>
+        <time>2026-12-09T08:53:25Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900693" lon="77.5181846">
+        <ele>854</ele>
+        <time>2026-12-09T08:53:30Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9006926" lon="77.5182128">
+        <ele>854</ele>
+        <time>2026-12-09T08:53:35Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9006868" lon="77.5182634">
+        <ele>854</ele>
+        <time>2026-12-09T08:53:40Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9006475" lon="77.5182811">
+        <ele>854</ele>
+        <time>2026-12-09T08:53:45Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9006126" lon="77.5182895">
+        <ele>856.1</ele>
+        <time>2026-12-09T08:53:51Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900575" lon="77.5182757">
+        <ele>864.2</ele>
+        <time>2026-12-09T08:53:56Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9005938" lon="77.5182628">
+        <ele>856.1</ele>
+        <time>2026-12-09T08:54:01Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9006495" lon="77.5182732">
+        <ele>854.2</ele>
+        <time>2026-12-09T08:54:06Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9006929" lon="77.5182711">
+        <ele>854.2</ele>
+        <time>2026-12-09T08:54:12Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007137" lon="77.5182404">
+        <ele>854.2</ele>
+        <time>2026-12-09T08:54:17Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007258" lon="77.5182057">
+        <ele>854</ele>
+        <time>2026-12-09T08:54:22Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007281" lon="77.5181704">
+        <ele>854</ele>
+        <time>2026-12-09T08:54:28Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007349" lon="77.5181415">
+        <ele>853.5</ele>
+        <time>2026-12-09T08:54:33Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007362" lon="77.5180965">
+        <ele>853.5</ele>
+        <time>2026-12-09T08:54:38Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007102" lon="77.5180704">
+        <ele>854.2</ele>
+        <time>2026-12-09T08:54:44Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007141" lon="77.5180748">
+        <ele>854</ele>
+        <time>2026-12-09T08:54:49Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007148" lon="77.5180808">
+        <ele>854.2</ele>
+        <time>2026-12-09T08:54:55Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007183" lon="77.5180899">
+        <ele>854.2</ele>
+        <time>2026-12-09T08:55:00Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007342" lon="77.5180827">
+        <ele>854.2</ele>
+        <time>2026-12-09T08:55:06Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007469" lon="77.5180404">
+        <ele>854.6</ele>
+        <time>2026-12-09T08:55:11Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007541" lon="77.5179946">
+        <ele>853.5</ele>
+        <time>2026-12-09T08:55:16Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007544" lon="77.517949">
+        <ele>853.1</ele>
+        <time>2026-12-09T08:55:21Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007571" lon="77.5179054">
+        <ele>853.1</ele>
+        <time>2026-12-09T08:55:26Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007717" lon="77.51786">
+        <ele>853.1</ele>
+        <time>2026-12-09T08:55:32Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9007837" lon="77.5178234">
+        <ele>853.1</ele>
+        <time>2026-12-09T08:55:37Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008019" lon="77.5177857">
+        <ele>853</ele>
+        <time>2026-12-09T08:55:42Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008118" lon="77.5177446">
+        <ele>853</ele>
+        <time>2026-12-09T08:55:47Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008267" lon="77.5176887">
+        <ele>853</ele>
+        <time>2026-12-09T08:55:53Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>1.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008441" lon="77.5176462">
+        <ele>850</ele>
+        <time>2026-12-09T08:55:58Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008715" lon="77.5176095">
+        <ele>850</ele>
+        <time>2026-12-09T08:56:03Z</time>
+        <hdop>3.9</hdop>
+        <extensions>
+          <osmand:speed>1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9008939" lon="77.5175751">
+        <ele>850</ele>
+        <time>2026-12-09T08:56:08Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009219" lon="77.5175487">
+        <ele>850</ele>
+        <time>2026-12-09T08:56:13Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009535" lon="77.5175471">
+        <ele>850</ele>
+        <time>2026-12-09T08:56:19Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009521" lon="77.5175514">
+        <ele>851.1</ele>
+        <time>2026-12-09T08:56:24Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009523" lon="77.5175377">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:56:30Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.900951" lon="77.517533">
+        <ele>851.1</ele>
+        <time>2026-12-09T08:56:35Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009486" lon="77.5175322">
+        <ele>851.1</ele>
+        <time>2026-12-09T08:56:40Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009643" lon="77.5175365">
+        <ele>851.5</ele>
+        <time>2026-12-09T08:56:46Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010081" lon="77.5175622">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:56:51Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010419" lon="77.5175825">
+        <ele>850</ele>
+        <time>2026-12-09T08:56:56Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010353" lon="77.5175632">
+        <ele>850</ele>
+        <time>2026-12-09T08:57:01Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.90105" lon="77.5175599">
+        <ele>849.3</ele>
+        <time>2026-12-09T08:57:07Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010526" lon="77.5175665">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:57:12Z</time>
+        <hdop>3.9</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010584" lon="77.5175678">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:57:18Z</time>
+        <hdop>4.2</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901055" lon="77.517556">
+        <ele>848.9</ele>
+        <time>2026-12-09T08:57:28Z</time>
+        <hdop>6.2</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010516" lon="77.5175428">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:57:35Z</time>
+        <hdop>7.2</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010443" lon="77.5175326">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:57:41Z</time>
+        <hdop>8</hdop>
+      </trkpt>
+      <trkpt lat="12.9010443" lon="77.5175379">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:57:48Z</time>
+        <hdop>7.5</hdop>
+      </trkpt>
+      <trkpt lat="12.9010397" lon="77.5175344">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:57:55Z</time>
+        <hdop>7.7</hdop>
+      </trkpt>
+      <trkpt lat="12.9010353" lon="77.5175327">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:58:02Z</time>
+        <hdop>8.3</hdop>
+      </trkpt>
+      <trkpt lat="12.9010342" lon="77.5175315">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:58:09Z</time>
+        <hdop>8.5</hdop>
+      </trkpt>
+      <trkpt lat="12.9010329" lon="77.5175333">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:58:17Z</time>
+        <hdop>8.6</hdop>
+      </trkpt>
+      <trkpt lat="12.9010266" lon="77.5175309">
+        <ele>851.1</ele>
+        <time>2026-12-09T08:58:22Z</time>
+        <hdop>8.6</hdop>
+      </trkpt>
+      <trkpt lat="12.9010349" lon="77.517542">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:58:29Z</time>
+        <hdop>8.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010378" lon="77.5175418">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:58:35Z</time>
+        <hdop>9</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010405" lon="77.517542">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:58:40Z</time>
+        <hdop>8.6</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901026" lon="77.5175208">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:58:46Z</time>
+        <hdop>6.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010258" lon="77.5175362">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:58:52Z</time>
+        <hdop>4.3</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010506" lon="77.5175566">
+        <ele>849.5</ele>
+        <time>2026-12-09T08:58:57Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010928" lon="77.5175965">
+        <ele>851.1</ele>
+        <time>2026-12-09T08:59:03Z</time>
+        <hdop>4.1</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9011484" lon="77.5175946">
+        <ele>851.1</ele>
+        <time>2026-12-09T08:59:08Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9011975" lon="77.517572">
+        <ele>849.3</ele>
+        <time>2026-12-09T08:59:13Z</time>
+        <hdop>4.2</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012358" lon="77.5175859">
+        <ele>851.8</ele>
+        <time>2026-12-09T08:59:18Z</time>
+        <hdop>4.2</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012599" lon="77.5176188">
+        <ele>851.8</ele>
+        <time>2026-12-09T08:59:23Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012539" lon="77.5176379">
+        <ele>849.6</ele>
+        <time>2026-12-09T08:59:28Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012469" lon="77.5176613">
+        <ele>850.8</ele>
+        <time>2026-12-09T08:59:34Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012439" lon="77.5176737">
+        <ele>849.8</ele>
+        <time>2026-12-09T08:59:39Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012419" lon="77.517678">
+        <ele>849.7</ele>
+        <time>2026-12-09T08:59:45Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9012411" lon="77.5176773">
+        <ele>849.7</ele>
+        <time>2026-12-09T08:59:51Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9012411" lon="77.5176804">
+        <ele>849.7</ele>
+        <time>2026-12-09T08:59:56Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9012407" lon="77.5176827">
+        <ele>851.8</ele>
+        <time>2026-12-09T09:00:01Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9012387" lon="77.5176842">
+        <ele>851.8</ele>
+        <time>2026-12-09T09:00:06Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9012699" lon="77.5177011">
+        <ele>850</ele>
+        <time>2026-12-09T09:00:11Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012961" lon="77.5177175">
+        <ele>849.6</ele>
+        <time>2026-12-09T09:00:17Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901309" lon="77.5177233">
+        <ele>849.6</ele>
+        <time>2026-12-09T09:00:22Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013148" lon="77.5177192">
+        <ele>849.8</ele>
+        <time>2026-12-09T09:00:28Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012989" lon="77.5177323">
+        <ele>849.8</ele>
+        <time>2026-12-09T09:00:33Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013095" lon="77.5177283">
+        <ele>850.8</ele>
+        <time>2026-12-09T09:00:38Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013369" lon="77.5177199">
+        <ele>850.8</ele>
+        <time>2026-12-09T09:00:43Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013782" lon="77.5177312">
+        <ele>851.1</ele>
+        <time>2026-12-09T09:00:48Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9014289" lon="77.5177405">
+        <ele>850.7</ele>
+        <time>2026-12-09T09:00:53Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9014727" lon="77.5177131">
+        <ele>857</ele>
+        <time>2026-12-09T09:00:58Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015032" lon="77.5176999">
+        <ele>857</ele>
+        <time>2026-12-09T09:01:03Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015407" lon="77.5176964">
+        <ele>856.5</ele>
+        <time>2026-12-09T09:01:09Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015827" lon="77.5176974">
+        <ele>853.6</ele>
+        <time>2026-12-09T09:01:14Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015935" lon="77.5177207">
+        <ele>852.2</ele>
+        <time>2026-12-09T09:01:19Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015849" lon="77.5177365">
+        <ele>852.5</ele>
+        <time>2026-12-09T09:01:24Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015738" lon="77.517748">
+        <ele>852.5</ele>
+        <time>2026-12-09T09:01:30Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901572" lon="77.5177587">
+        <ele>852.2</ele>
+        <time>2026-12-09T09:01:35Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9015715" lon="77.5177627">
+        <ele>850.8</ele>
+        <time>2026-12-09T09:01:40Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.901559" lon="77.5177694">
+        <ele>854.2</ele>
+        <time>2026-12-09T09:01:45Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901525" lon="77.5177714">
+        <ele>854.2</ele>
+        <time>2026-12-09T09:01:50Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901486" lon="77.5177517">
+        <ele>851.4</ele>
+        <time>2026-12-09T09:01:55Z</time>
+        <hdop>3.9</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9014556" lon="77.5177003">
+        <ele>851.2</ele>
+        <time>2026-12-09T09:02:00Z</time>
+        <hdop>3.9</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9014213" lon="77.5176653">
+        <ele>851.4</ele>
+        <time>2026-12-09T09:02:06Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013897" lon="77.5176582">
+        <ele>851.4</ele>
+        <time>2026-12-09T09:02:11Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013528" lon="77.5176541">
+        <ele>849.8</ele>
+        <time>2026-12-09T09:02:17Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013016" lon="77.517647">
+        <ele>850</ele>
+        <time>2026-12-09T09:02:23Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012494" lon="77.51765">
+        <ele>849.8</ele>
+        <time>2026-12-09T09:02:28Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012084" lon="77.5176192">
+        <ele>849.6</ele>
+        <time>2026-12-09T09:02:33Z</time>
+        <hdop>4.1</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9011943" lon="77.5175932">
+        <ele>849.6</ele>
+        <time>2026-12-09T09:02:38Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9011985" lon="77.5175686">
+        <ele>849</ele>
+        <time>2026-12-09T09:02:43Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012173" lon="77.5175252">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:02:48Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012502" lon="77.51748">
+        <ele>849.3</ele>
+        <time>2026-12-09T09:02:53Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012869" lon="77.5174243">
+        <ele>849.3</ele>
+        <time>2026-12-09T09:02:59Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013026" lon="77.5173814">
+        <ele>849.3</ele>
+        <time>2026-12-09T09:03:04Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013098" lon="77.5173509">
+        <ele>849</ele>
+        <time>2026-12-09T09:03:09Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013218" lon="77.5173158">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:03:14Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013426" lon="77.5172958">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:03:19Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013515" lon="77.5172944">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:03:25Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013524" lon="77.5172893">
+        <ele>849</ele>
+        <time>2026-12-09T09:03:30Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013704" lon="77.5172554">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:03:35Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013831" lon="77.5172108">
+        <ele>849</ele>
+        <time>2026-12-09T09:03:40Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013891" lon="77.5171744">
+        <ele>849</ele>
+        <time>2026-12-09T09:03:45Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013748" lon="77.5171432">
+        <ele>849.4</ele>
+        <time>2026-12-09T09:03:50Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013453" lon="77.5171139">
+        <ele>849.3</ele>
+        <time>2026-12-09T09:03:56Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013094" lon="77.5170893">
+        <ele>850.7</ele>
+        <time>2026-12-09T09:04:01Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901265" lon="77.5170659">
+        <ele>850.7</ele>
+        <time>2026-12-09T09:04:06Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012041" lon="77.5170489">
+        <ele>849.3</ele>
+        <time>2026-12-09T09:04:11Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9011479" lon="77.5170428">
+        <ele>847.6</ele>
+        <time>2026-12-09T09:04:17Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9011131" lon="77.5170462">
+        <ele>847.6</ele>
+        <time>2026-12-09T09:04:22Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901102" lon="77.5170688">
+        <ele>848.2</ele>
+        <time>2026-12-09T09:04:27Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010995" lon="77.5170735">
+        <ele>848.2</ele>
+        <time>2026-12-09T09:04:32Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9011049" lon="77.5170883">
+        <ele>849</ele>
+        <time>2026-12-09T09:04:38Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010919" lon="77.5171075">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:04:43Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010572" lon="77.5171246">
+        <ele>851.4</ele>
+        <time>2026-12-09T09:04:48Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010253" lon="77.5171321">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:04:54Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010138" lon="77.517134">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:04:59Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901009" lon="77.5171356">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:05:04Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010049" lon="77.5171364">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:05:09Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009992" lon="77.5171543">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:05:14Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009951" lon="77.5171992">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:05:19Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009918" lon="77.5172362">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:05:24Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009737" lon="77.5172711">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:05:30Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009713" lon="77.5173118">
+        <ele>850</ele>
+        <time>2026-12-09T09:05:35Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009607" lon="77.5173494">
+        <ele>851.4</ele>
+        <time>2026-12-09T09:05:41Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009513" lon="77.5173855">
+        <ele>851.4</ele>
+        <time>2026-12-09T09:05:46Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009428" lon="77.5174318">
+        <ele>849.5</ele>
+        <time>2026-12-09T09:05:52Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009161" lon="77.5174768">
+        <ele>849.5</ele>
+        <time>2026-12-09T09:05:57Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009233" lon="77.5175186">
+        <ele>851.1</ele>
+        <time>2026-12-09T09:06:02Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9009669" lon="77.5175452">
+        <ele>851.1</ele>
+        <time>2026-12-09T09:06:07Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010021" lon="77.5175693">
+        <ele>849.5</ele>
+        <time>2026-12-09T09:06:13Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.90103" lon="77.517599">
+        <ele>849.3</ele>
+        <time>2026-12-09T09:06:18Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9010716" lon="77.5176233">
+        <ele>849.5</ele>
+        <time>2026-12-09T09:06:23Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9011361" lon="77.5176169">
+        <ele>851.1</ele>
+        <time>2026-12-09T09:06:29Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9011777" lon="77.5175676">
+        <ele>851.1</ele>
+        <time>2026-12-09T09:06:34Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9011924" lon="77.5175214">
+        <ele>850</ele>
+        <time>2026-12-09T09:06:39Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9011943" lon="77.5174644">
+        <ele>849</ele>
+        <time>2026-12-09T09:06:45Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012021" lon="77.5174195">
+        <ele>849.3</ele>
+        <time>2026-12-09T09:06:50Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012091" lon="77.5173893">
+        <ele>849.3</ele>
+        <time>2026-12-09T09:06:55Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012187" lon="77.5173544">
+        <ele>849</ele>
+        <time>2026-12-09T09:07:00Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012416" lon="77.5173172">
+        <ele>849.3</ele>
+        <time>2026-12-09T09:07:05Z</time>
+        <hdop>3.9</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9012746" lon="77.5172863">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:07:10Z</time>
+        <hdop>3.9</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013009" lon="77.5172427">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:07:16Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013316" lon="77.5171984">
+        <ele>848.9</ele>
+        <time>2026-12-09T09:07:21Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013546" lon="77.5171718">
+        <ele>849</ele>
+        <time>2026-12-09T09:07:26Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9013896" lon="77.5171642">
+        <ele>849.3</ele>
+        <time>2026-12-09T09:07:31Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9014337" lon="77.5171795">
+        <ele>849.5</ele>
+        <time>2026-12-09T09:07:37Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9014768" lon="77.5171825">
+        <ele>849.5</ele>
+        <time>2026-12-09T09:07:43Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015213" lon="77.5171856">
+        <ele>849.3</ele>
+        <time>2026-12-09T09:07:48Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9015697" lon="77.5171889">
+        <ele>850.7</ele>
+        <time>2026-12-09T09:07:53Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9016228" lon="77.5171905">
+        <ele>851.4</ele>
+        <time>2026-12-09T09:07:58Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9016725" lon="77.5172026">
+        <ele>857.3</ele>
+        <time>2026-12-09T09:08:03Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>1.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9017262" lon="77.5172106">
+        <ele>857.3</ele>
+        <time>2026-12-09T09:08:09Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9017712" lon="77.5172207">
+        <ele>859.4</ele>
+        <time>2026-12-09T09:08:14Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9018173" lon="77.5172424">
+        <ele>857</ele>
+        <time>2026-12-09T09:08:19Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>1.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901868" lon="77.5172877">
+        <ele>859.4</ele>
+        <time>2026-12-09T09:08:25Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019037" lon="77.5173089">
+        <ele>859.4</ele>
+        <time>2026-12-09T09:08:30Z</time>
+        <hdop>4.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019507" lon="77.5173243">
+        <ele>859.4</ele>
+        <time>2026-12-09T09:08:35Z</time>
+        <hdop>4.5</hdop>
+        <extensions>
+          <osmand:speed>1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901972" lon="77.5173115">
+        <ele>857.3</ele>
+        <time>2026-12-09T09:08:40Z</time>
+        <hdop>4</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019809" lon="77.5173025">
+        <ele>859.4</ele>
+        <time>2026-12-09T09:08:46Z</time>
+        <hdop>4.1</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019945" lon="77.5172803">
+        <ele>857.3</ele>
+        <time>2026-12-09T09:08:51Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019949" lon="77.5172805">
+        <ele>857.3</ele>
+        <time>2026-12-09T09:08:56Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019971" lon="77.5172826">
+        <ele>860.9</ele>
+        <time>2026-12-09T09:09:02Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019974" lon="77.5172824">
+        <ele>860.8</ele>
+        <time>2026-12-09T09:09:07Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019984" lon="77.5172797">
+        <ele>859.4</ele>
+        <time>2026-12-09T09:09:12Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9019998" lon="77.5172796">
+        <ele>859.6</ele>
+        <time>2026-12-09T09:09:17Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9019996" lon="77.5172792">
+        <ele>859.6</ele>
+        <time>2026-12-09T09:09:22Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9019995" lon="77.5172797">
+        <ele>862.8</ele>
+        <time>2026-12-09T09:09:27Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9019993" lon="77.51728">
+        <ele>859.6</ele>
+        <time>2026-12-09T09:09:33Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.901999" lon="77.5172807">
+        <ele>859.4</ele>
+        <time>2026-12-09T09:09:38Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.902003" lon="77.5172945">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:09:44Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020092" lon="77.5173566">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:09:49Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019909" lon="77.5174033">
+        <ele>857.3</ele>
+        <time>2026-12-09T09:09:54Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019813" lon="77.5174441">
+        <ele>859.6</ele>
+        <time>2026-12-09T09:10:00Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019776" lon="77.5174869">
+        <ele>857.3</ele>
+        <time>2026-12-09T09:10:05Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901973" lon="77.5175285">
+        <ele>857.3</ele>
+        <time>2026-12-09T09:10:10Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019798" lon="77.5175809">
+        <ele>857.3</ele>
+        <time>2026-12-09T09:10:15Z</time>
+        <hdop>3.9</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019634" lon="77.5176266">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:10:21Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019639" lon="77.5176683">
+        <ele>856.7</ele>
+        <time>2026-12-09T09:10:26Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901969" lon="77.517715">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:10:31Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019709" lon="77.5177653">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:10:37Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019332" lon="77.5178009">
+        <ele>857</ele>
+        <time>2026-12-09T09:10:42Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9018975" lon="77.5178286">
+        <ele>857.3</ele>
+        <time>2026-12-09T09:10:48Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019118" lon="77.5178485">
+        <ele>857.3</ele>
+        <time>2026-12-09T09:10:53Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019095" lon="77.5178724">
+        <ele>857.3</ele>
+        <time>2026-12-09T09:10:58Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9018542" lon="77.5178842">
+        <ele>857.3</ele>
+        <time>2026-12-09T09:11:04Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9018443" lon="77.5178954">
+        <ele>857</ele>
+        <time>2026-12-09T09:11:09Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9018419" lon="77.5178963">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:11:14Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.901843" lon="77.5178992">
+        <ele>857.3</ele>
+        <time>2026-12-09T09:11:21Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9018426" lon="77.517899">
+        <ele>859.4</ele>
+        <time>2026-12-09T09:11:26Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9018438" lon="77.5178999">
+        <ele>856.8</ele>
+        <time>2026-12-09T09:11:32Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9018542" lon="77.5178972">
+        <ele>856.8</ele>
+        <time>2026-12-09T09:11:37Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019203" lon="77.5178945">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:11:42Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019544" lon="77.5179074">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:11:47Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019783" lon="77.5178989">
+        <ele>855.8</ele>
+        <time>2026-12-09T09:11:52Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019826" lon="77.5179016">
+        <ele>855.8</ele>
+        <time>2026-12-09T09:11:57Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019775" lon="77.517913">
+        <ele>855.8</ele>
+        <time>2026-12-09T09:12:02Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019717" lon="77.5179178">
+        <ele>855.7</ele>
+        <time>2026-12-09T09:12:08Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019754" lon="77.5179177">
+        <ele>855.8</ele>
+        <time>2026-12-09T09:12:13Z</time>
+        <hdop>3.1</hdop>
+      </trkpt>
+      <trkpt lat="12.9019749" lon="77.5179177">
+        <ele>855.8</ele>
+        <time>2026-12-09T09:12:19Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9019783" lon="77.5179182">
+        <ele>855.8</ele>
+        <time>2026-12-09T09:12:24Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9019779" lon="77.5179188">
+        <ele>855.8</ele>
+        <time>2026-12-09T09:12:29Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019779" lon="77.5179205">
+        <ele>855.8</ele>
+        <time>2026-12-09T09:12:35Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9019846" lon="77.5179231">
+        <ele>857</ele>
+        <time>2026-12-09T09:12:40Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020278" lon="77.5179447">
+        <ele>857</ele>
+        <time>2026-12-09T09:12:45Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020624" lon="77.5179917">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:12:50Z</time>
+        <hdop>4.1</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020839" lon="77.5180414">
+        <ele>856.8</ele>
+        <time>2026-12-09T09:12:55Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902131" lon="77.5180598">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:13:01Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.90217" lon="77.518078">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:13:06Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022073" lon="77.5180948">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:13:12Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022291" lon="77.5180874">
+        <ele>858.3</ele>
+        <time>2026-12-09T09:13:17Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022409" lon="77.5180984">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:13:22Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022214" lon="77.5180942">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:13:27Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022004" lon="77.5181192">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:13:32Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022035" lon="77.5181392">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:13:37Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022136" lon="77.5181534">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:13:42Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021943" lon="77.5181696">
+        <ele>859</ele>
+        <time>2026-12-09T09:13:48Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021948" lon="77.5181992">
+        <ele>856.7</ele>
+        <time>2026-12-09T09:13:53Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021951" lon="77.5182366">
+        <ele>856.7</ele>
+        <time>2026-12-09T09:13:59Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021803" lon="77.5182638">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:14:04Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021741" lon="77.5183046">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:14:09Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021817" lon="77.5183424">
+        <ele>859.3</ele>
+        <time>2026-12-09T09:14:14Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021659" lon="77.5183803">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:14:20Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021722" lon="77.5184044">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:14:25Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021634" lon="77.5184242">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:14:30Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021486" lon="77.5184363">
+        <ele>859.7</ele>
+        <time>2026-12-09T09:14:35Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021429" lon="77.5184385">
+        <ele>859.7</ele>
+        <time>2026-12-09T09:14:41Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021436" lon="77.5184461">
+        <ele>859.7</ele>
+        <time>2026-12-09T09:14:46Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902144" lon="77.5184498">
+        <ele>859.7</ele>
+        <time>2026-12-09T09:14:51Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021452" lon="77.5184551">
+        <ele>859.7</ele>
+        <time>2026-12-09T09:14:56Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021494" lon="77.5184765">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:15:02Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.90215" lon="77.5184899">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:15:07Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021458" lon="77.5185032">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:15:12Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021395" lon="77.5185333">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:15:17Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902123" lon="77.5185643">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:15:22Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021357" lon="77.5185953">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:15:28Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021468" lon="77.5186329">
+        <ele>859.7</ele>
+        <time>2026-12-09T09:15:33Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902152" lon="77.5186578">
+        <ele>859.7</ele>
+        <time>2026-12-09T09:15:38Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021306" lon="77.5187117">
+        <ele>859.4</ele>
+        <time>2026-12-09T09:15:44Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021251" lon="77.5187564">
+        <ele>859.4</ele>
+        <time>2026-12-09T09:15:49Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021189" lon="77.5187961">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:15:54Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021112" lon="77.5188282">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:15:59Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902089" lon="77.5188681">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:16:05Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020549" lon="77.5189095">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:16:10Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020483" lon="77.5189717">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:16:15Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020322" lon="77.5190193">
+        <ele>859</ele>
+        <time>2026-12-09T09:16:20Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020512" lon="77.5190609">
+        <ele>859</ele>
+        <time>2026-12-09T09:16:26Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9020912" lon="77.5190796">
+        <ele>859</ele>
+        <time>2026-12-09T09:16:31Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021135" lon="77.5190717">
+        <ele>859.2</ele>
+        <time>2026-12-09T09:16:36Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021116" lon="77.5190664">
+        <ele>859</ele>
+        <time>2026-12-09T09:16:42Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021103" lon="77.5190659">
+        <ele>859</ele>
+        <time>2026-12-09T09:16:47Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021282" lon="77.519072">
+        <ele>859.2</ele>
+        <time>2026-12-09T09:16:52Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021831" lon="77.5190742">
+        <ele>859.2</ele>
+        <time>2026-12-09T09:16:58Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021943" lon="77.5190433">
+        <ele>859.2</ele>
+        <time>2026-12-09T09:17:04Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9021996" lon="77.5190046">
+        <ele>859.2</ele>
+        <time>2026-12-09T09:17:09Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022096" lon="77.518973">
+        <ele>859.2</ele>
+        <time>2026-12-09T09:17:15Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022206" lon="77.5189343">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:17:20Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022341" lon="77.5188941">
+        <ele>859.4</ele>
+        <time>2026-12-09T09:17:25Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022463" lon="77.5188402">
+        <ele>859.3</ele>
+        <time>2026-12-09T09:17:31Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022571" lon="77.5188013">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:17:36Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022696" lon="77.5187663">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:17:41Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022627" lon="77.518728">
+        <ele>860.5</ele>
+        <time>2026-12-09T09:17:46Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022678" lon="77.5186931">
+        <ele>860.5</ele>
+        <time>2026-12-09T09:17:52Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902271" lon="77.5186613">
+        <ele>860.4</ele>
+        <time>2026-12-09T09:17:57Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022681" lon="77.5186399">
+        <ele>860.5</ele>
+        <time>2026-12-09T09:18:03Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022654" lon="77.5186475">
+        <ele>860.5</ele>
+        <time>2026-12-09T09:18:08Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022642" lon="77.5186557">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:18:14Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022649" lon="77.5186565">
+        <ele>860.5</ele>
+        <time>2026-12-09T09:18:20Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9022669" lon="77.5186558">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:18:25Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9022678" lon="77.5186533">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:18:30Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9022676" lon="77.5186527">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:18:35Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9022678" lon="77.5186515">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:18:40Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9022686" lon="77.5186524">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:18:45Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9022682" lon="77.5186517">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:18:50Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9022677" lon="77.5186517">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:18:55Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9022688" lon="77.5186522">
+        <ele>860.5</ele>
+        <time>2026-12-09T09:19:00Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902271" lon="77.5186537">
+        <ele>859.8</ele>
+        <time>2026-12-09T09:19:06Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022713" lon="77.5186528">
+        <ele>860.5</ele>
+        <time>2026-12-09T09:19:11Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9022658" lon="77.5186512">
+        <ele>860.5</ele>
+        <time>2026-12-09T09:19:16Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023149" lon="77.5186346">
+        <ele>861.9</ele>
+        <time>2026-12-09T09:19:21Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902358" lon="77.5185976">
+        <ele>860.5</ele>
+        <time>2026-12-09T09:19:26Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023896" lon="77.5185509">
+        <ele>860.5</ele>
+        <time>2026-12-09T09:19:31Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024078" lon="77.518509">
+        <ele>860.5</ele>
+        <time>2026-12-09T09:19:37Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024169" lon="77.5184663">
+        <ele>859.7</ele>
+        <time>2026-12-09T09:19:43Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024271" lon="77.5184295">
+        <ele>859.9</ele>
+        <time>2026-12-09T09:19:48Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024377" lon="77.5184043">
+        <ele>859.2</ele>
+        <time>2026-12-09T09:19:54Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902433" lon="77.518408">
+        <ele>859.3</ele>
+        <time>2026-12-09T09:20:00Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024349" lon="77.5184077">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:20:05Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024372" lon="77.5184078">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:20:10Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024404" lon="77.5183981">
+        <ele>859.3</ele>
+        <time>2026-12-09T09:20:15Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024613" lon="77.5183581">
+        <ele>859.3</ele>
+        <time>2026-12-09T09:20:20Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902482" lon="77.5183061">
+        <ele>858.3</ele>
+        <time>2026-12-09T09:20:26Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024837" lon="77.5182739">
+        <ele>858.3</ele>
+        <time>2026-12-09T09:20:31Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024794" lon="77.5182327">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:20:37Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024722" lon="77.5181939">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:20:42Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024809" lon="77.5181561">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:20:48Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024732" lon="77.5181143">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:20:53Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024621" lon="77.5180913">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:20:58Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024655" lon="77.5180849">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:21:03Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024624" lon="77.518073">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:21:08Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024606" lon="77.5180402">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:21:13Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024646" lon="77.5179797">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:21:19Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024682" lon="77.5179298">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:21:24Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024665" lon="77.5178821">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:21:30Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024538" lon="77.5178662">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:21:35Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024427" lon="77.5178662">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:21:41Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024406" lon="77.5178673">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:21:46Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024387" lon="77.5178657">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:21:51Z</time>
+        <hdop>3.1</hdop>
+      </trkpt>
+      <trkpt lat="12.9024382" lon="77.5178666">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:21:56Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9024474" lon="77.5178497">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:22:01Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024421" lon="77.5177946">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:22:06Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024232" lon="77.517765">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:22:11Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024326" lon="77.5177447">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:22:16Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024345" lon="77.5177105">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:22:22Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902422" lon="77.5176706">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:22:27Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024386" lon="77.517626">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:22:32Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024594" lon="77.5175917">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:22:38Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024712" lon="77.5175799">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:22:43Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024672" lon="77.5175573">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:22:48Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024639" lon="77.5175328">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:22:53Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024612" lon="77.5175393">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:22:58Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024611" lon="77.5175462">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:23:04Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024646" lon="77.5175459">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:23:09Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902457" lon="77.5175361">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:23:14Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024204" lon="77.5175201">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:23:20Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023694" lon="77.5175139">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:23:25Z</time>
+        <hdop>3.9</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023497" lon="77.5175193">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:23:31Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023316" lon="77.5174747">
+        <ele>856.9</ele>
+        <time>2026-12-09T09:23:36Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023007" lon="77.5174143">
+        <ele>855.7</ele>
+        <time>2026-12-09T09:23:41Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023114" lon="77.5173999">
+        <ele>855.7</ele>
+        <time>2026-12-09T09:23:46Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023024" lon="77.5173974">
+        <ele>855.7</ele>
+        <time>2026-12-09T09:23:52Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902311" lon="77.5174257">
+        <ele>856.9</ele>
+        <time>2026-12-09T09:23:57Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023569" lon="77.5174539">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:24:02Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024208" lon="77.5174946">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:24:07Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>1.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024445" lon="77.5175407">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:24:12Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024359" lon="77.5175404">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:24:18Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024294" lon="77.5175512">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:24:23Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024289" lon="77.5175588">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:24:28Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024228" lon="77.5175601">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:24:33Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024247" lon="77.5175626">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:24:38Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024248" lon="77.5175646">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:24:43Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024264" lon="77.5175633">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:24:49Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024236" lon="77.5175597">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:24:54Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024226" lon="77.5175597">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:25:00Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024222" lon="77.5175604">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:25:06Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9024228" lon="77.5175612">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:25:11Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.902422" lon="77.5175628">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:25:16Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9024217" lon="77.5175616">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:25:21Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9024225" lon="77.5175616">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:25:26Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024232" lon="77.5175615">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:25:31Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024259" lon="77.5175615">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:25:36Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9024249" lon="77.5175621">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:25:41Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9024249" lon="77.5175626">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:25:47Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024265" lon="77.5175625">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:25:52Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024254" lon="77.5175648">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:25:57Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024257" lon="77.5175633">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:26:02Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024245" lon="77.5175627">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:26:07Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024228" lon="77.5175623">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:26:12Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024229" lon="77.517565">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:26:17Z</time>
+        <hdop>3.1</hdop>
+      </trkpt>
+      <trkpt lat="12.902423" lon="77.5175656">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:26:22Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9024264" lon="77.5175676">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:26:27Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.902428" lon="77.5175663">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:26:33Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024284" lon="77.5175658">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:26:38Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024256" lon="77.5175636">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:26:44Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024244" lon="77.5175624">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:26:49Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024258" lon="77.517563">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:26:55Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024258" lon="77.5175606">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:27:00Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024266" lon="77.5175622">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:27:05Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9024286" lon="77.5175636">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:27:11Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9024262" lon="77.5175645">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:27:16Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024529" lon="77.5176214">
+        <ele>857.1</ele>
+        <time>2026-12-09T09:27:21Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024543" lon="77.5176839">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:27:27Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024459" lon="77.517745">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:27:32Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024469" lon="77.5177975">
+        <ele>859.3</ele>
+        <time>2026-12-09T09:27:37Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024502" lon="77.5178469">
+        <ele>859.3</ele>
+        <time>2026-12-09T09:27:42Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024599" lon="77.5178868">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:27:47Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024734" lon="77.5179283">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:27:53Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024802" lon="77.5179695">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:27:59Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024887" lon="77.5180045">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:28:04Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.90249" lon="77.5180568">
+        <ele>857.5</ele>
+        <time>2026-12-09T09:28:10Z</time>
+        <hdop>4</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024796" lon="77.5181044">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:28:16Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024314" lon="77.5181061">
+        <ele>859.3</ele>
+        <time>2026-12-09T09:28:21Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023932" lon="77.5181056">
+        <ele>859.7</ele>
+        <time>2026-12-09T09:28:26Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.5</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023734" lon="77.5180957">
+        <ele>859</ele>
+        <time>2026-12-09T09:28:31Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023742" lon="77.5180934">
+        <ele>859</ele>
+        <time>2026-12-09T09:28:36Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902373" lon="77.5180955">
+        <ele>859.3</ele>
+        <time>2026-12-09T09:28:41Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023665" lon="77.5181078">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:28:46Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023471" lon="77.5181298">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:28:52Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023488" lon="77.5181375">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:28:57Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023484" lon="77.5181432">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:29:03Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902345" lon="77.5181457">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:29:09Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.902345" lon="77.5181476">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:29:15Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9023447" lon="77.5181486">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:29:20Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9023446" lon="77.5181481">
+        <ele>858.2</ele>
+        <time>2026-12-09T09:29:25Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9023461" lon="77.5181459">
+        <ele>858.2</ele>
+        <time>2026-12-09T09:29:30Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023613" lon="77.5181401">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:29:35Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024216" lon="77.5181324">
+        <ele>857.2</ele>
+        <time>2026-12-09T09:29:40Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024797" lon="77.5181567">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:29:46Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9025053" lon="77.5182201">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:29:51Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024788" lon="77.5182838">
+        <ele>859.7</ele>
+        <time>2026-12-09T09:29:56Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024492" lon="77.5183359">
+        <ele>859.7</ele>
+        <time>2026-12-09T09:30:02Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024601" lon="77.5184144">
+        <ele>859.9</ele>
+        <time>2026-12-09T09:30:07Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>1.3</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024316" lon="77.5184702">
+        <ele>859.9</ele>
+        <time>2026-12-09T09:30:12Z</time>
+        <hdop>3.8</hdop>
+        <extensions>
+          <osmand:speed>1.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024134" lon="77.5185109">
+        <ele>861.9</ele>
+        <time>2026-12-09T09:30:17Z</time>
+        <hdop>3.7</hdop>
+        <extensions>
+          <osmand:speed>1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024248" lon="77.5185514">
+        <ele>861.9</ele>
+        <time>2026-12-09T09:30:22Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024189" lon="77.5185914">
+        <ele>861.1</ele>
+        <time>2026-12-09T09:30:27Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023996" lon="77.518631">
+        <ele>861.1</ele>
+        <time>2026-12-09T09:30:32Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023862" lon="77.5186752">
+        <ele>861.1</ele>
+        <time>2026-12-09T09:30:37Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023866" lon="77.5187215">
+        <ele>860.3</ele>
+        <time>2026-12-09T09:30:42Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023889" lon="77.5187614">
+        <ele>859.7</ele>
+        <time>2026-12-09T09:30:48Z</time>
+        <hdop>3.5</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023638" lon="77.5188107">
+        <ele>859.7</ele>
+        <time>2026-12-09T09:30:53Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023432" lon="77.5188585">
+        <ele>859.5</ele>
+        <time>2026-12-09T09:30:58Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023353" lon="77.5189132">
+        <ele>859.4</ele>
+        <time>2026-12-09T09:31:04Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023447" lon="77.5189612">
+        <ele>859</ele>
+        <time>2026-12-09T09:31:09Z</time>
+        <hdop>3.6</hdop>
+        <extensions>
+          <osmand:speed>0.9</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023585" lon="77.518987">
+        <ele>859</ele>
+        <time>2026-12-09T09:31:14Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.6</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023678" lon="77.5189919">
+        <ele>859</ele>
+        <time>2026-12-09T09:31:19Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023672" lon="77.5189947">
+        <ele>859</ele>
+        <time>2026-12-09T09:31:24Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023644" lon="77.5189975">
+        <ele>859</ele>
+        <time>2026-12-09T09:31:30Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023505" lon="77.5190443">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:31:35Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9023713" lon="77.5190963">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:31:40Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024135" lon="77.5191155">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:31:45Z</time>
+        <hdop>3.3</hdop>
+        <extensions>
+          <osmand:speed>0.7</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902434" lon="77.5191292">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:31:51Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024318" lon="77.5191392">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:31:56Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024344" lon="77.5191457">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:32:01Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902436" lon="77.5191474">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:32:06Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9024317" lon="77.5191482">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:32:11Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024315" lon="77.5191518">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:32:16Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024333" lon="77.5191528">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:32:21Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024333" lon="77.5191547">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:32:26Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024338" lon="77.5191509">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:32:32Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024341" lon="77.5191546">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:32:37Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024331" lon="77.5191523">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:32:43Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024346" lon="77.5191507">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:32:48Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024358" lon="77.5191493">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:32:53Z</time>
+        <hdop>3.2</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024365" lon="77.519149">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:32:58Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024326" lon="77.5191515">
+        <ele>858.8</ele>
+        <time>2026-12-09T09:33:03Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024296" lon="77.5191508">
+        <ele>858.8</ele>
+        <time>2026-12-09T09:33:09Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024289" lon="77.5191509">
+        <ele>858.8</ele>
+        <time>2026-12-09T09:33:14Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024311" lon="77.5191518">
+        <ele>858.8</ele>
+        <time>2026-12-09T09:33:20Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024294" lon="77.5191528">
+        <ele>858.9</ele>
+        <time>2026-12-09T09:33:26Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024295" lon="77.5191524">
+        <ele>858.8</ele>
+        <time>2026-12-09T09:33:32Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9024322" lon="77.5191533">
+        <ele>858.8</ele>
+        <time>2026-12-09T09:33:37Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9024588" lon="77.5191512">
+        <ele>858.8</ele>
+        <time>2026-12-09T09:33:42Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.902498" lon="77.5191484">
+        <ele>858.8</ele>
+        <time>2026-12-09T09:33:47Z</time>
+        <hdop>4</hdop>
+        <extensions>
+          <osmand:speed>0.8</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9025364" lon="77.5191444">
+        <ele>858.1</ele>
+        <time>2026-12-09T09:33:52Z</time>
+        <hdop>4.1</hdop>
+        <extensions>
+          <osmand:speed>0.4</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9025408" lon="77.5191372">
+        <ele>858.1</ele>
+        <time>2026-12-09T09:33:57Z</time>
+        <hdop>3.4</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9025424" lon="77.5191342">
+        <ele>857.8</ele>
+        <time>2026-12-09T09:34:03Z</time>
+        <hdop>3.1</hdop>
+        <extensions>
+          <osmand:speed>0.1</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9025416" lon="77.5191311">
+        <ele>857.8</ele>
+        <time>2026-12-09T09:34:08Z</time>
+        <hdop>3</hdop>
+        <extensions>
+          <osmand:speed>0.2</osmand:speed>
+        </extensions>
+      </trkpt>
+      <trkpt lat="12.9025455" lon="77.5191359">
+        <ele>857</ele>
+        <time>2026-12-09T09:34:14Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9025469" lon="77.5191375">
+        <ele>857.8</ele>
+        <time>2026-12-09T09:34:20Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9025479" lon="77.5191393">
+        <ele>856.9</ele>
+        <time>2026-12-09T09:34:25Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9025479" lon="77.5191396">
+        <ele>856.9</ele>
+        <time>2026-12-09T09:34:30Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9025462" lon="77.5191395">
+        <ele>857.8</ele>
+        <time>2026-12-09T09:34:35Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9025459" lon="77.5191387">
+        <ele>857.8</ele>
+        <time>2026-12-09T09:34:40Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9025451" lon="77.5191386">
+        <ele>857.6</ele>
+        <time>2026-12-09T09:34:46Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9025443" lon="77.5191381">
+        <ele>857.6</ele>
+        <time>2026-12-09T09:34:51Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9025441" lon="77.5191387">
+        <ele>857</ele>
+        <time>2026-12-09T09:34:56Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.9025437" lon="77.5191383">
+        <ele>857.7</ele>
+        <time>2026-12-09T09:35:02Z</time>
+        <hdop>3</hdop>
+      </trkpt>
+      <trkpt lat="12.902764" lon="77.5192114" />
+    </trkseg>
+  </trk>
+  <extensions>
+    <osmand:color>#00000000</osmand:color>
+    <osmand:coloring_type>solid</osmand:coloring_type>
+    <osmand:elevation_meters>1000.0</osmand:elevation_meters>
+    <osmand:line_3d_visualization_by_type>none</osmand:line_3d_visualization_by_type>
+    <osmand:line_3d_visualization_position_type>top</osmand:line_3d_visualization_position_type>
+    <osmand:line_3d_visualization_wall_color_type>none</osmand:line_3d_visualization_wall_color_type>
+    <osmand:line_style>solid</osmand:line_style>
+    <osmand:show_arrows>false</osmand:show_arrows>
+    <osmand:show_start_finish>true</osmand:show_start_finish>
+    <osmand:split_interval>0.0</osmand:split_interval>
+    <osmand:split_type>no_split</osmand:split_type>
+    <osmand:vertical_exaggeration_scale>1.0</osmand:vertical_exaggeration_scale>
+    <osmand:points_groups>
+      <group name="" color="#B4D00D0D" icon="special_star" background="circle" />
+    </osmand:points_groups>
+  </extensions>
+</gpx>

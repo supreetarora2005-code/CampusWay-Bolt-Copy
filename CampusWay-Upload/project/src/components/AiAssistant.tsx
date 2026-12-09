@@ -1,79 +1,61 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Bot, Send, X, Sparkles, MapPin } from 'lucide-react';
+import { Bot, Send, X, Sparkles, MapPin, Mic, MicOff } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
-import { CAMPUS_LOCATIONS, locationKeywords, type CampusLocation } from '@/data/campus';
+import { useCampusDirectory } from '@/data/verified-campus';
+import {
+  createCampusSearchPlaces,
+  resolveCampusLocations,
+  type CampusSearchMatch,
+} from '@/data/location-search';
 
 interface Message {
   role: 'bot' | 'user';
   text: string;
-  location?: CampusLocation;
+  match?: CampusSearchMatch;
+  choices?: CampusSearchMatch[];
 }
+
+interface SpeechRecognitionResultLike {
+  0?: { transcript: string };
+}
+
+interface SpeechRecognitionEventLike {
+  results: ArrayLike<SpeechRecognitionResultLike>;
+}
+
+interface SpeechRecognitionLike {
+  lang: string;
+  interimResults: boolean;
+  continuous: boolean;
+  onresult: ((event: SpeechRecognitionEventLike) => void) | null;
+  onerror: (() => void) | null;
+  onend: (() => void) | null;
+  start: () => void;
+  stop: () => void;
+}
+
+type SpeechRecognitionConstructor = new () => SpeechRecognitionLike;
 
 const SUGGESTIONS: Record<'en' | 'kn' | 'hi', string[]> = {
-  en: ['Where is the library?', 'Canteen location', 'ECE department', 'Samsung lab'],
-  kn: ['ಗ್ರಂಥಾಲಯ ಎಲ್ಲಿದೆ?', 'ಅಪ್ಪಣೆ ಎಲ್ಲಿದೆ?', 'ಇಸಿಇ ಇಲಾಖೆ', 'ಸ್ಯಾಮ್‌ಸಂಗ್ ಪ್ರಯೋಗಾಲಯ'],
-  hi: ['पुस्तकालय कहां है?', 'कैंटीन कहां है?', 'ईसीई विभाग', 'सैमसंग लैब'],
-};
-
-const SYN: Record<string, string[]> = {
-  library: ['library', 'ಗ್ರಂಥಾಲಯ', 'पुस्तकालय', 'lib', 'books'],
-  canteen: ['canteen', 'ಅಪ್ಪಣೆ', 'कैंटीन', 'food', 'eat', 'cafe', 'kiosk', 'juice'],
-  ece: ['ece', 'electronics', 'ಇಸಿಇ', 'ईसीई', 'ec ', 'vlsi'],
-  cse: ['cse', 'computer science', 'ಸಿಎಸ್‌ಇ', 'सीएसई', 'cs ', 'aiml', 'ai & ml', 'data science', 'cyber'],
-  eee: ['eee', 'electrical', 'ಇಇಇ', 'ईईई', 'ee '],
-  mech: ['mech', 'mechanical', 'ಮೆಕ್ಯಾನಿಕಲ್', 'मैकेनिकल', 'civil', 'ಸಿವಿಲ್', 'सिविल'],
-  mba: ['mba', 'ಎಂಬಿಎ', 'एमबीए', 'mca', 'ಎಂಸಿಎ', 'एमसीए', 'management', 'csbs'],
-  samsung: ['samsung', 'ಸ್ಯಾಮ್‌ಸಂಗ್', 'सैमसंग', 'innovation', 'sic'],
-  labs: ['lab', 'labs', 'ಪ್ರಯೋಗಾಲಯ', 'लैब', 'research'],
-  sports: ['sports', 'ground', 'ಕ್ರೀಡಾ', 'खेल', 'gym', 'cricket', 'play'],
-  admin: ['admin', 'office', 'principal', 'admission', 'exam cell', 'accounts', 'ಆಡಳಿತ', 'प्रशासन'],
-};
-
-function findLocation(query: string): CampusLocation | undefined {
-  const q = query.toLowerCase();
-  const direct = CAMPUS_LOCATIONS.find(
-    (l) => locationKeywords(l).split(/[,/]/).some((kw) => kw.trim() && q.includes(kw.trim())) ||
-      CAMPUS_LOCATIONS.some((x) => x.id === l.id && q.includes(x.name.toLowerCase()))
-  );
-  if (direct) return direct;
-
-  for (const words of Object.values(SYN)) {
-    if (words.some((w) => q.includes(w))) {
-      const key = Object.keys(SYN).find((k) => SYN[k] === words)!;
-      const target = SYN_MATCH[key];
-      if (target) return CAMPUS_LOCATIONS.find((l) => target.includes(l.id));
-    }
-  }
-
-  return CAMPUS_LOCATIONS.find((l) => {
-    const kw = locationKeywords(l);
-    return q.split(/\s+/).some((word) => word.length > 3 && kw.includes(word));
-  });
-}
-
-const SYN_MATCH: Record<string, string[]> = {
-  library: ['central-library'],
-  canteen: ['main-canteen', 'food-court'],
-  ece: ['ece-block'],
-  cse: ['cse-block'],
-  eee: ['eee-block'],
-  mech: ['mech-civil-block'],
-  mba: ['mba-mca-block'],
-  samsung: ['samsung-ic'],
-  labs: ['research-labs', 'samsung-ic'],
-  sports: ['sports-ground'],
-  admin: ['admin-block'],
+  en: ['Mech block', 'Civil', 'Canteen', 'Admin block'],
+  kn: ['ಗ್ರಂಥಾಲಯ ಎಲ್ಲಿದೆ?', 'ಕ್ಯಾಂಟೀನ್', 'ಇಸಿಇ ಇಲಾಖೆ', 'ಆಡಳಿತ ಬ್ಲಾಕ್'],
+  hi: ['पुस्तकालय कहां है?', 'कैंटीन', 'ईसीई विभाग', 'प्रशासनिक ब्लॉक'],
 };
 
 export default function AiAssistant() {
   const { lang, t } = useLanguage();
   const navigate = useNavigate();
+  const { locations, entries, isLoading } = useCampusDirectory();
+  const searchPlaces = useMemo(() => createCampusSearchPlaces(locations, entries), [locations, entries]);
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState('');
   const [messages, setMessages] = useState<Message[]>([]);
   const [typing, setTyping] = useState(false);
+  const [isListening, setIsListening] = useState(false);
+  const [voiceError, setVoiceError] = useState('');
   const scrollRef = useRef<HTMLDivElement>(null);
+  const recognitionRef = useRef<SpeechRecognitionLike | null>(null);
 
   useEffect(() => {
     setMessages([{ role: 'bot', text: t('ai.greeting') }]);
@@ -83,29 +65,117 @@ export default function AiAssistant() {
     scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight, behavior: 'smooth' });
   }, [messages, typing, open]);
 
+  useEffect(() => () => recognitionRef.current?.stop(), []);
+
+  const openMatch = (match: CampusSearchMatch) => {
+    setOpen(false);
+    if (match.place.kind === 'survey') {
+      navigate(`/explore?surveyDestination=${encodeURIComponent(match.place.slug)}`);
+      return;
+    }
+    if (match.place.kind === 'verified') {
+      navigate(`/explore?destination=${encodeURIComponent(match.place.slug)}`);
+      return;
+    }
+    navigate(`/directory?q=${encodeURIComponent(match.place.name)}`);
+  };
+
+  const getMatchMessage = (match: CampusSearchMatch) => {
+    const name = lang === 'kn' && match.place.nameKn
+      ? match.place.nameKn
+      : lang === 'hi' && match.place.nameHi
+        ? match.place.nameHi
+        : match.place.name;
+    const mapping = match.resolvedDestination
+      ? `“${match.matchedAlias ?? match.place.name}” → ${match.resolvedDestination}. `
+      : '';
+    if (match.place.kind === 'survey') {
+      return `${mapping}${name} is an original survey point (${match.place.sourceDetails}). It is awaiting review and cannot be used for confirmed walking directions.`;
+    }
+    if (match.place.kind === 'directory') {
+      return `${mapping}${name} is listed in the campus directory, but does not have a verified map coordinate yet.`;
+    }
+    return `${mapping}${name} is a verified campus location. Use the map to view it or request directions if routing is enabled.`;
+  };
+
   const ask = (raw: string) => {
     const query = raw.trim();
     if (!query) return;
-    setMessages((m) => [...m, { role: 'user', text: query }]);
+    setMessages((current) => [...current, { role: 'user', text: query }]);
     setInput('');
     setTyping(true);
     window.setTimeout(() => {
-      const loc = findLocation(query);
+      const matches = resolveCampusLocations(query, searchPlaces);
       setTyping(false);
-      if (loc) {
-        const name = lang === 'kn' && loc.nameKn ? loc.nameKn : lang === 'hi' && loc.nameHi ? loc.nameHi : loc.name;
-        setMessages((m) => [
-          ...m,
-          {
-            role: 'bot',
-            location: loc,
-            text: `${name} ${t('ai.whereIs')} — approx. ${Math.round(2 + loc.mapX / 12)} ${t('ai.walkTime')}.`,
-          },
-        ]);
-      } else {
-        setMessages((m) => [...m, { role: 'bot', text: t('ai.notFound') }]);
+      if (matches.length === 0) {
+        setMessages((current) => [...current, {
+          role: 'bot',
+          text: isLoading ? 'Campus locations are still loading. Please try again in a moment.' : t('ai.notFound'),
+        }]);
+        return;
       }
-    }, 600);
+      if (matches.length > 1) {
+        const destinations = Array.from(new Set(matches.map((match) => match.resolvedDestination ?? match.place.name)));
+        setMessages((current) => [...current, {
+          role: 'bot',
+          text: `I found ${matches.length} matching campus records${destinations.length ? ` for ${destinations.join(', ')}` : ''}. Select the intended point; survey candidates are not confirmed routes.`,
+          choices: matches,
+        }]);
+        return;
+      }
+      const match = matches[0];
+      setMessages((current) => [...current, { role: 'bot', text: getMatchMessage(match), match }]);
+    }, 250);
+  };
+
+  const startVoiceSearch = () => {
+    if (recognitionRef.current) {
+      recognitionRef.current.stop();
+      recognitionRef.current = null;
+      setIsListening(false);
+      return;
+    }
+
+    const speechWindow = window as Window & {
+      SpeechRecognition?: SpeechRecognitionConstructor;
+      webkitSpeechRecognition?: SpeechRecognitionConstructor;
+    };
+    const SpeechRecognitionApi = speechWindow.SpeechRecognition ?? speechWindow.webkitSpeechRecognition;
+    if (!SpeechRecognitionApi) {
+      setVoiceError('Voice search is not supported by this browser. Use the text search instead.');
+      return;
+    }
+
+    const recognition = new SpeechRecognitionApi();
+    recognition.lang = lang === 'kn' ? 'kn-IN' : lang === 'hi' ? 'hi-IN' : 'en-IN';
+    recognition.interimResults = false;
+    recognition.continuous = false;
+    recognition.onresult = (event) => {
+      const transcript = Array.from(event.results)
+        .map((result) => result[0]?.transcript ?? '')
+        .join(' ')
+        .trim();
+      if (transcript) ask(transcript);
+    };
+    recognition.onerror = () => {
+      setVoiceError('Voice search could not start. Check microphone permission or use text search.');
+      setIsListening(false);
+      recognitionRef.current = null;
+    };
+    recognition.onend = () => {
+      setIsListening(false);
+      recognitionRef.current = null;
+    };
+    recognitionRef.current = recognition;
+    setVoiceError('');
+    setIsListening(true);
+    try {
+      recognition.start();
+    } catch {
+      setVoiceError('Voice search could not start. Use the text search instead.');
+      setIsListening(false);
+      recognitionRef.current = null;
+    }
   };
 
   return (
@@ -154,24 +224,41 @@ export default function AiAssistant() {
                   }`}
                 >
                   <p>{m.text}</p>
-                  {m.location && (
-                    <div className="mt-2.5 flex flex-col gap-1.5 border-t border-navy-100 pt-2.5">
-                      <Link
-                        to={`/location/${m.location.id}`}
-                        onClick={() => setOpen(false)}
-                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-700 hover:underline"
-                      >
-                        <MapPin size={12} /> {t('ai.viewDetails')}
-                      </Link>
-                      <button
-                        onClick={() => {
-                          setOpen(false);
-                          navigate(`/explore?destination=${m.location!.id}`);
-                        }}
-                        className="inline-flex w-fit items-center gap-1.5 text-xs font-semibold text-teal-700 hover:underline"
-                      >
-                        <Sparkles size={12} /> {t('ai.navigateTo')}
-                      </button>
+                  {(m.match || m.choices?.length) && (
+                    <div className="mt-2.5 flex flex-col gap-2 border-t border-navy-100 pt-2.5">
+                      {(m.match ? [m.match] : m.choices ?? []).map((match, index) => (
+                        <div key={`${match.place.id}-${index}`} className="rounded-xl bg-navy-50 px-3 py-2.5">
+                          <p className="text-xs font-semibold text-navy-900">{match.place.name}</p>
+                          <p className="mt-0.5 text-[11px] leading-relaxed text-navy-600">
+                            {match.place.kind === 'survey'
+                              ? `${match.place.sourceDetails} · review candidate`
+                              : match.place.kind === 'directory'
+                                ? 'Directory listing · no verified map coordinate'
+                                : 'Verified campus location'}
+                          </p>
+                          <button
+                            type="button"
+                            onClick={() => openMatch(match)}
+                            className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-teal-700 hover:underline"
+                          >
+                            <MapPin size={12} />
+                            {match.place.kind === 'survey'
+                              ? 'Inspect survey point'
+                              : match.place.kind === 'directory'
+                                ? 'Open directory result'
+                                : t('ai.navigateTo')}
+                          </button>
+                          {match.place.kind === 'verified' && (
+                            <Link
+                              to={`/location/${match.place.slug}`}
+                              onClick={() => setOpen(false)}
+                              className="ml-3 inline-flex items-center gap-1.5 text-xs font-semibold text-teal-700 hover:underline"
+                            >
+                              {t('ai.viewDetails')}
+                            </Link>
+                          )}
+                        </div>
+                      ))}
                     </div>
                   )}
                 </div>
@@ -215,8 +302,18 @@ export default function AiAssistant() {
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder={t('ai.placeholder')}
-              className="flex-1 rounded-xl border border-navy-200 bg-white px-3.5 py-2.5 text-sm outline-none transition focus:border-teal-500 focus:ring-2 focus:ring-teal-500/30"
+              aria-label="Search campus destinations"
+              className="min-w-0 flex-1 rounded-xl border border-navy-200 bg-white px-3.5 py-2.5 text-sm outline-none transition focus:border-teal-500 focus:ring-2 focus:ring-teal-500/30"
             />
+            <button
+              type="button"
+              onClick={startVoiceSearch}
+              aria-label={isListening ? 'Stop voice search' : 'Start voice search'}
+              aria-pressed={isListening}
+              className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition ${isListening ? 'bg-amber-100 text-amber-900' : 'bg-navy-50 text-navy-700 hover:bg-teal-50 hover:text-teal-800'}`}
+            >
+              {isListening ? <MicOff size={16} /> : <Mic size={16} />}
+            </button>
             <button
               type="submit"
               className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-teal-500 text-white transition hover:bg-teal-600"
@@ -225,6 +322,8 @@ export default function AiAssistant() {
               <Send size={16} />
             </button>
           </form>
+          {isListening && <p className="border-t border-navy-100 px-4 py-2 text-xs text-navy-600" role="status">Listening for a destination…</p>}
+          {voiceError && <p className="border-t border-red-100 bg-red-50 px-4 py-2 text-xs text-red-800" role="alert">{voiceError}</p>}
         </div>
       )}
     </>

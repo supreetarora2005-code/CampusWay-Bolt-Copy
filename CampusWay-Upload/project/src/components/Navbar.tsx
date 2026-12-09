@@ -163,7 +163,7 @@ export default function Navbar() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-1 md:flex">
+        <nav className="hidden items-center gap-1 xl:flex">
           {NAV_ITEMS.map((item) => (
             <NavLink key={item.to} to={item.to} className={linkClass} end={item.to === '/'}>
               {t(item.key)}
@@ -171,7 +171,7 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-3 md:flex">
+        <div className="hidden items-center gap-3 xl:flex">
           {langSwitcher(false)}
           {user ? (
             accountMenu(false)
@@ -200,7 +200,7 @@ export default function Navbar() {
         </div>
 
         <button
-          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-navy-800 transition hover:bg-navy-50 md:hidden"
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-navy-800 transition hover:bg-navy-50 xl:hidden"
           onClick={() => setOpen((v) => !v)}
           aria-label="Toggle navigation menu"
           aria-expanded={open}
@@ -211,7 +211,7 @@ export default function Navbar() {
       </div>
 
       {open && (
-        <nav id="mobile-navigation" className="border-t border-navy-100 bg-white px-4 pb-4 pt-2 md:hidden">
+        <nav id="mobile-navigation" className="border-t border-navy-100 bg-white px-4 pb-4 pt-2 xl:hidden">
           {NAV_ITEMS.map((item) => (
             <NavLink
               key={item.to}

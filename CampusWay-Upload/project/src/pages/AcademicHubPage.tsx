@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link, useLocation, useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import useSWR from 'swr';
 import { ArrowRight, BookOpenCheck, GraduationCap, LoaderCircle, ShieldCheck, Users } from 'lucide-react';
 import { useAuth } from '@/auth/AuthContext';

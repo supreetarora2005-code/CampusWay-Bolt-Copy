@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { Navigation, Route as RouteIcon, Search, X } from 'lucide-react';
+import { MapPin, Navigation, Route as RouteIcon, Search, X } from 'lucide-react';
 import CampusMap from '@/components/CampusMapLoader';
 import type { MapPoint } from '@/components/CampusMap';
 import {
@@ -12,6 +12,13 @@ import {
   type VerifiedCampusLocation,
 } from '@/data/verified-campus';
 import { useLanguage } from '@/i18n/LanguageContext';
+import { createCampusSearchPlaces, resolveCampusLocations, type CampusSearchPlace } from '@/data/location-search';
+import {
+  getSurveyWaypointById,
+  getSurveyWaypointId,
+  type SurveyWaypointFeature,
+} from '@/data/campusway-survey';
+import campusPlanImage from '@/data/survey-source/SOURCE_RNS_campus_plan.webp';
 
 interface WalkingRoute {
   positions: MapPoint[];
@@ -41,8 +48,10 @@ function getGeolocationMessage(code: number) {
 export default function ExplorePage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const { lang, t } = useLanguage();
-  const { categories, locations, isLoading, error } = useCampusDirectory();
+  const { categories, locations, entries, isLoading, error } = useCampusDirectory();
   const [query, setQuery] = useState('');
+  const [showSurveyTrace, setShowSurveyTrace] = useState(false);
+  const [showSurveyWaypoints, setShowSurveyWaypoints] = useState(true);
   const [userLocation, setUserLocation] = useState<MapPoint | null>(null);
   const [locationError, setLocationError] = useState('');
   const [route, setRoute] = useState<WalkingRoute | null>(null);
@@ -51,29 +60,28 @@ export default function ExplorePage() {
   const [isRouting, setIsRouting] = useState(false);
   const lastRouteRequestAt = useRef(0);
   const destinationKey = searchParams.get('destination');
+  const surveyDestinationKey = searchParams.get('surveyDestination');
   const destination = locations.find(
     (location) => location.slug === destinationKey || location.id === destinationKey
   );
+  const selectedSurveyWaypoint = getSurveyWaypointById(surveyDestinationKey);
   const categoryFilter = searchParams.get('category') ?? 'all';
   const canRoute = destination ? canWalkRouteTo(destination) : false;
+  const searchPlaces = useMemo(() => createCampusSearchPlaces(locations, entries), [locations, entries]);
+  const searchMatches = useMemo(() => resolveCampusLocations(query, searchPlaces), [query, searchPlaces]);
+  const matchingPlaceIds = useMemo(
+    () => new Set(searchMatches.map((match) => match.place.id)),
+    [searchMatches]
+  );
+  const filteredSurvey = searchMatches.filter((match) => match.place.kind === 'survey');
 
   const filtered = useMemo(() => {
-    const normalizedQuery = query.trim().toLocaleLowerCase();
+    const hasQuery = Boolean(query.trim());
     return locations.filter((location) => {
       const matchesCategory = categoryFilter === 'all' || location.category.slug === categoryFilter;
-      const searchableText = [
-        location.name,
-        location.nameKn,
-        location.nameHi,
-        location.category.name,
-        ...Object.values(location.description),
-      ]
-        .filter(Boolean)
-        .join(' ')
-        .toLocaleLowerCase();
-      return matchesCategory && (!normalizedQuery || searchableText.includes(normalizedQuery));
+      return matchesCategory && (!hasQuery || matchingPlaceIds.has(`location:${location.id}`));
     });
-  }, [categoryFilter, locations, query]);
+  }, [categoryFilter, locations, matchingPlaceIds, query]);
 
   const updateSearchParams = (updates: Record<string, string | null>) => {
     const next = new URLSearchParams(searchParams);
@@ -85,9 +93,24 @@ export default function ExplorePage() {
   };
 
   const setDestination = (location?: VerifiedCampusLocation) => {
-    updateSearchParams({ destination: location?.slug ?? null });
+    updateSearchParams({ destination: location?.slug ?? null, surveyDestination: null });
     setRoute(null);
     setRouteError('');
+  };
+
+  const setSurveyDestination = (id: string) => {
+    updateSearchParams({ destination: null, surveyDestination: id });
+    setRoute(null);
+    setRouteError('');
+  };
+
+  const selectSurveyWaypoint = (waypoint: SurveyWaypointFeature) => {
+    if (waypoint.properties?.review_status !== 'review_candidate') return;
+    setSurveyDestination(getSurveyWaypointId(waypoint));
+  };
+
+  const selectSurveyPlace = (place: CampusSearchPlace) => {
+    if (place.kind === 'survey') setSurveyDestination(place.slug);
   };
 
   const detectCurrentLocation = () => {
@@ -185,11 +208,51 @@ export default function ExplorePage() {
               highlightedId={destination?.id}
               userLocation={userLocation}
               route={route?.positions}
+              showSurveyTrace={showSurveyTrace}
+              showSurveyWaypoints={showSurveyWaypoints}
+              selectedSurveyWaypointId={selectedSurveyWaypoint ? getSurveyWaypointId(selectedSurveyWaypoint) : null}
               onSelectLocation={setDestination}
+              onSelectSurveyWaypoint={selectSurveyWaypoint}
             />
           </div>
 
-          {destination ? (
+          <section className="mt-4 rounded-2xl border border-navy-100 bg-white p-4 shadow-card" aria-label="Survey review map layers">
+            <div className="flex flex-wrap gap-x-6 gap-y-3">
+              <label className="inline-flex items-center gap-2 text-sm font-medium text-navy-800">
+                <input type="checkbox" checked={showSurveyWaypoints} onChange={(event) => setShowSurveyWaypoints(event.target.checked)} className="size-4 accent-teal-600" />
+                Survey waypoint markers
+              </label>
+              <label className="inline-flex items-center gap-2 text-sm font-medium text-navy-800">
+                <input type="checkbox" checked={showSurveyTrace} onChange={(event) => setShowSurveyTrace(event.target.checked)} className="size-4 accent-amber-700" />
+                Raw GPS trace
+              </label>
+            </div>
+            <p className="mt-3 text-xs leading-relaxed text-navy-600">
+              Orange points and the dashed line are review-only survey data, not verified pedestrian routes. The GPX metadata labels the track activity as car; verify it in the field before treating it as a walking path. Candidate waypoints are not eligible for directions.
+            </p>
+          </section>
+
+          <details className="mt-4 overflow-hidden rounded-2xl border border-navy-100 bg-white shadow-card">
+            <summary className="cursor-pointer px-4 py-3 text-sm font-semibold text-navy-800">Photographed campus plan reference</summary>
+            <div className="border-t border-navy-100 p-3">
+              <img src={campusPlanImage} alt="Photographed RNSIT campus plan showing academic blocks, the auditorium, library, hostels, canteen, sports courts, and central courtyard" className="h-auto w-full rounded-xl" loading="lazy" />
+              <p className="mt-2 text-xs leading-relaxed text-navy-600">Used only to check names and broad spatial relationships. The paper map is not georeferenced and was not used to create coordinates.</p>
+            </div>
+          </details>
+
+          {selectedSurveyWaypoint ? (
+            <div className="mt-4 rounded-2xl border border-amber-200 bg-amber-50 p-4" role="status">
+              <div className="flex items-start gap-3">
+                <MapPin size={18} className="mt-0.5 shrink-0 text-amber-800" aria-hidden="true" />
+                <div className="min-w-0 flex-1">
+                  <p className="font-semibold text-navy-900">{selectedSurveyWaypoint.properties?.name}</p>
+                  <p className="mt-1 text-sm text-navy-700">Survey candidate only · {selectedSurveyWaypoint.properties?.source_file} · waypoint {selectedSurveyWaypoint.properties?.source_waypoint_number}</p>
+                  <p className="mt-2 text-xs leading-relaxed text-amber-900">This GPS point still requires field review. It is shown at the source coordinate but cannot be used for turn-by-turn navigation yet.</p>
+                </div>
+                <button type="button" onClick={() => updateSearchParams({ surveyDestination: null })} className="rounded-full p-1.5 text-navy-500 transition hover:bg-amber-100 hover:text-navy-800" aria-label="Clear survey point selection"><X size={16} /></button>
+              </div>
+            </div>
+          ) : destination ? (
             <div className="mt-4 rounded-2xl border border-teal-200 bg-teal-50 p-4">
               <div className="flex items-start gap-3">
                 <RouteIcon size={18} className="mt-0.5 shrink-0 text-teal-700" aria-hidden="true" />
@@ -246,6 +309,11 @@ export default function ExplorePage() {
                 aria-label="Search verified campus locations"
               />
             </div>
+            {searchMatches.some((match) => match.resolvedDestination) && (
+              <p className="mt-2 text-xs leading-relaxed text-teal-800" role="status">
+                &quot;{query.trim()}&quot; resolves to {Array.from(new Set(searchMatches.flatMap((match) => match.resolvedDestination ? [match.resolvedDestination] : []))).join(', ')}. Review candidates are not routeable.
+              </p>
+            )}
             <h3 className="mt-5 text-sm font-semibold text-navy-900">Categories</h3>
             <div className="mt-3 flex flex-wrap gap-2">
               <button
@@ -345,6 +413,29 @@ export default function ExplorePage() {
               )}
             </ul>
           </section>
+
+          {filteredSurvey.length > 0 && (
+            <section className="rounded-2xl border border-amber-200 bg-white p-5 shadow-card" aria-labelledby="survey-results-title">
+              <h2 id="survey-results-title" className="text-sm font-semibold text-navy-900">Survey candidates · not verified</h2>
+              <p className="mt-1 text-xs leading-relaxed text-navy-600">Select a source point to inspect it on the map. These points cannot be routed until reviewed.</p>
+              <ul className="mt-3 max-h-80 overflow-y-auto pr-1">
+                {filteredSurvey.map(({ place, matchedAlias, resolvedDestination }) => (
+                  <li key={place.id} className="border-b border-navy-100 last:border-0">
+                    <button
+                      type="button"
+                      onClick={() => selectSurveyPlace(place)}
+                      aria-pressed={Boolean(selectedSurveyWaypoint && getSurveyWaypointId(selectedSurveyWaypoint) === place.slug)}
+                      className={`w-full rounded-xl px-3 py-3 text-left transition ${selectedSurveyWaypoint && getSurveyWaypointId(selectedSurveyWaypoint) === place.slug ? 'bg-amber-100' : 'hover:bg-amber-50'}`}
+                    >
+                      {matchedAlias && resolvedDestination && <span className="block text-xs font-semibold text-amber-900">&quot;{matchedAlias}&quot; → {resolvedDestination}</span>}
+                      <span className="mt-1 block text-sm font-medium text-navy-900">{place.name}</span>
+                      <span className="mt-1 block text-xs text-navy-500">{place.sourceDetails} · review candidate</span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
         </aside>
       </section>
     </>

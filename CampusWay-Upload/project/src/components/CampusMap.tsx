@@ -1,6 +1,7 @@
 import { useEffect, useMemo } from 'react';
-import { divIcon, type LatLngTuple } from 'leaflet';
+import { circleMarker, divIcon, type LatLngTuple } from 'leaflet';
 import {
+  GeoJSON as LeafletGeoJSON,
   MapContainer,
   Marker,
   Polyline,
@@ -13,6 +14,14 @@ import { MapPin } from 'lucide-react';
 import type { VerifiedCampusLocation } from '@/data/verified-campus';
 import { getCategoryName, getLocationDescription, getLocationName } from '@/data/verified-campus';
 import { useLanguage } from '@/i18n/LanguageContext';
+import {
+  CAMPUS_SURVEY_TRACE,
+  CAMPUS_SURVEY_REVIEW_COLLECTION,
+  CAMPUS_SURVEY_REVIEW_WAYPOINTS,
+  getSurveyWaypointId,
+  getSurveyWaypointPosition,
+  type SurveyWaypointFeature,
+} from '@/data/campusway-survey';
 
 export type MapPoint = LatLngTuple;
 
@@ -21,17 +30,23 @@ export interface CampusMapProps {
   highlightedId?: string | null;
   userLocation?: MapPoint | null;
   route?: MapPoint[] | null;
+  showSurveyTrace?: boolean;
+  showSurveyWaypoints?: boolean;
+  selectedSurveyWaypointId?: string | null;
   onSelectLocation?: (location: VerifiedCampusLocation) => void;
+  onSelectSurveyWaypoint?: (waypoint: SurveyWaypointFeature) => void;
 }
 
 function MapCamera({
   selectedLocation,
   userLocation,
   route,
+  selectedSurveyWaypoint,
 }: {
   selectedLocation?: VerifiedCampusLocation;
   userLocation?: MapPoint | null;
   route?: MapPoint[] | null;
+  selectedSurveyWaypoint?: SurveyWaypointFeature;
 }) {
   const map = useMap();
 
@@ -50,8 +65,12 @@ function MapCamera({
         selectedLocation.coordinatePrecision === 'campus_reference' ? 16 : 18,
         { duration: 0.7 }
       );
+      return;
     }
-  }, [map, route, selectedLocation, userLocation]);
+    if (selectedSurveyWaypoint) {
+      map.flyTo(getSurveyWaypointPosition(selectedSurveyWaypoint), 19, { duration: 0.7 });
+    }
+  }, [map, route, selectedLocation, selectedSurveyWaypoint, userLocation]);
 
   return null;
 }
@@ -61,7 +80,11 @@ export default function CampusMap({
   highlightedId,
   userLocation,
   route,
+  showSurveyTrace = false,
+  showSurveyWaypoints = false,
+  selectedSurveyWaypointId,
   onSelectLocation,
+  onSelectSurveyWaypoint,
 }: CampusMapProps) {
   const { lang } = useLanguage();
   const selectedLocation = locations.find((location) => location.id === highlightedId);
@@ -69,6 +92,10 @@ export default function CampusMap({
     selectedLocation ??
     locations.find((location) => location.locationType === 'campus') ??
     locations[0];
+  const initialSurveyWaypoint = CAMPUS_SURVEY_REVIEW_WAYPOINTS[0];
+  const selectedSurveyWaypoint = CAMPUS_SURVEY_REVIEW_WAYPOINTS.find(
+    (feature) => getSurveyWaypointId(feature) === selectedSurveyWaypointId
+  );
 
   const locationIcon = useMemo(
     () =>
@@ -103,7 +130,7 @@ export default function CampusMap({
     []
   );
 
-  if (!initialLocation) {
+  if (!initialLocation && !((showSurveyTrace || showSurveyWaypoints) && initialSurveyWaypoint)) {
     return (
       <div className="flex h-full min-h-64 flex-col items-center justify-center gap-3 bg-navy-50 px-6 text-center">
         <span className="flex size-12 items-center justify-center rounded-2xl bg-white text-teal-700 shadow-sm">
@@ -118,19 +145,75 @@ export default function CampusMap({
 
   return (
     <MapContainer
-      center={[initialLocation.latitude, initialLocation.longitude]}
-      zoom={initialLocation.coordinatePrecision === 'campus_reference' ? 16 : 18}
+      center={
+        initialLocation
+          ? [initialLocation.latitude, initialLocation.longitude]
+          : getSurveyWaypointPosition(initialSurveyWaypoint!)
+      }
+      zoom={initialLocation
+        ? initialLocation.coordinatePrecision === 'campus_reference' ? 16 : 18
+        : 17}
       minZoom={3}
       maxZoom={20}
       scrollWheelZoom
       className="h-full min-h-64 w-full"
-      aria-label="Interactive map of verified campus locations"
+      aria-label="Interactive campus map with verified locations and optional survey review layers"
     >
       <TileLayer
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a> contributors'
         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
       />
-      <MapCamera selectedLocation={selectedLocation} userLocation={userLocation} route={route} />
+      <MapCamera
+        selectedLocation={selectedLocation}
+        userLocation={userLocation}
+        route={route}
+        selectedSurveyWaypoint={selectedSurveyWaypoint}
+      />
+      {showSurveyTrace && CAMPUS_SURVEY_TRACE && (
+        <LeafletGeoJSON
+          data={CAMPUS_SURVEY_TRACE}
+          style={{ color: '#b45309', opacity: 0.82, weight: 3, dashArray: '6 6' }}
+        />
+      )}
+      {showSurveyWaypoints && (
+        <LeafletGeoJSON
+          data={CAMPUS_SURVEY_REVIEW_COLLECTION}
+          pointToLayer={(feature, latlng) => {
+            const selected = getSurveyWaypointId(feature as SurveyWaypointFeature) === selectedSurveyWaypointId;
+            const excluded = feature.properties?.review_status === 'exclude_from_campus_candidate';
+            return circleMarker(latlng, {
+              radius: selected ? 9 : 6,
+              color: selected ? '#0f766e' : excluded ? '#64748b' : '#b45309',
+              fillColor: selected ? '#14b8a6' : excluded ? '#94a3b8' : '#f59e0b',
+              fillOpacity: 0.88,
+              weight: 2,
+            });
+          }}
+          onEachFeature={(feature, layer) => {
+            const waypoint = feature as SurveyWaypointFeature;
+            const properties = waypoint.properties ?? {};
+            const popup = document.createElement('div');
+            const title = document.createElement('strong');
+            title.textContent = typeof properties.name === 'string' ? properties.name : 'Survey waypoint';
+            popup.append(title);
+            for (const [label, value] of [
+              ['Source', properties.source_file],
+              ['Waypoint', properties.source_waypoint_number],
+              ['Review status', properties.review_status],
+              ['Note', properties.note],
+            ] as const) {
+              if (value === undefined || value === null || value === '') continue;
+              const line = document.createElement('p');
+              line.textContent = `${label}: ${String(value)}`;
+              popup.append(line);
+            }
+            layer.bindPopup(popup);
+            layer.on('click', () => {
+              if (waypoint.geometry.type === 'Point') onSelectSurveyWaypoint?.(waypoint);
+            });
+          }}
+        />
+      )}
       {route && route.length > 1 && (
         <Polyline
           positions={route}
