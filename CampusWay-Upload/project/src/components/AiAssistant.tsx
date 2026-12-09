@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import { Bot, Send, X, Sparkles, MapPin, Mic, MicOff } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
-import { useCampusDirectory } from '@/data/verified-campus';
+import { CAMPUSWAY_LOCATIONS } from '@/data/campusway-navigation';
 import {
   createCampusSearchPlaces,
   resolveCampusLocations,
@@ -46,8 +46,7 @@ const SUGGESTIONS: Record<'en' | 'kn' | 'hi', string[]> = {
 export default function AiAssistant() {
   const { lang, t } = useLanguage();
   const navigate = useNavigate();
-  const { locations, entries, isLoading } = useCampusDirectory();
-  const searchPlaces = useMemo(() => createCampusSearchPlaces(locations, entries), [locations, entries]);
+  const searchPlaces = useMemo(() => createCampusSearchPlaces(CAMPUSWAY_LOCATIONS), []);
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState('');
   const [messages, setMessages] = useState<Message[]>([]);
@@ -69,33 +68,18 @@ export default function AiAssistant() {
 
   const openMatch = (match: CampusSearchMatch) => {
     setOpen(false);
-    if (match.place.kind === 'survey') {
-      navigate(`/explore?surveyDestination=${encodeURIComponent(match.place.slug)}`);
-      return;
-    }
-    if (match.place.kind === 'verified') {
-      navigate(`/explore?destination=${encodeURIComponent(match.place.slug)}`);
-      return;
-    }
-    navigate(`/directory?q=${encodeURIComponent(match.place.name)}`);
+    navigate(`/explore?destination=${encodeURIComponent(match.place.slug)}`);
   };
 
   const getMatchMessage = (match: CampusSearchMatch) => {
-    const name = lang === 'kn' && match.place.nameKn
-      ? match.place.nameKn
-      : lang === 'hi' && match.place.nameHi
-        ? match.place.nameHi
-        : match.place.name;
+    const name = match.place.name;
     const mapping = match.resolvedDestination
       ? `“${match.matchedAlias ?? match.place.name}” → ${match.resolvedDestination}. `
       : '';
     if (match.place.kind === 'survey') {
-      return `${mapping}${name} is an original survey point (${match.place.sourceDetails}). It is awaiting review and cannot be used for confirmed walking directions.`;
+      return `${mapping}${name} is a surveyed campus point. Its entrance and walking connections have not yet been field-verified.`;
     }
-    if (match.place.kind === 'directory') {
-      return `${mapping}${name} is listed in the campus directory, but does not have a verified map coordinate yet.`;
-    }
-    return `${mapping}${name} is a verified campus location. Use the map to view it or request directions if routing is enabled.`;
+    return `${mapping}${name} is named on the campus plan, but no GPS point was supplied, so it cannot be pinned or routed yet.`;
   };
 
   const ask = (raw: string) => {
@@ -110,7 +94,7 @@ export default function AiAssistant() {
       if (matches.length === 0) {
         setMessages((current) => [...current, {
           role: 'bot',
-          text: isLoading ? 'Campus locations are still loading. Please try again in a moment.' : t('ai.notFound'),
+          text: t('ai.notFound'),
         }]);
         return;
       }
@@ -231,10 +215,8 @@ export default function AiAssistant() {
                           <p className="text-xs font-semibold text-navy-900">{match.place.name}</p>
                           <p className="mt-0.5 text-[11px] leading-relaxed text-navy-600">
                             {match.place.kind === 'survey'
-                              ? `${match.place.sourceDetails} · review candidate`
-                              : match.place.kind === 'directory'
-                                ? 'Directory listing · no verified map coordinate'
-                                : 'Verified campus location'}
+                              ? 'Surveyed map point · walking directions not verified'
+                              : 'Campus plan name · no GPS point supplied'}
                           </p>
                           <button
                             type="button"
@@ -242,21 +224,8 @@ export default function AiAssistant() {
                             className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-teal-700 hover:underline"
                           >
                             <MapPin size={12} />
-                            {match.place.kind === 'survey'
-                              ? 'Inspect survey point'
-                              : match.place.kind === 'directory'
-                                ? 'Open directory result'
-                                : t('ai.navigateTo')}
+                            {match.place.kind === 'survey' ? t('ai.navigateTo') : 'View map listing'}
                           </button>
-                          {match.place.kind === 'verified' && (
-                            <Link
-                              to={`/location/${match.place.slug}`}
-                              onClick={() => setOpen(false)}
-                              className="ml-3 inline-flex items-center gap-1.5 text-xs font-semibold text-teal-700 hover:underline"
-                            >
-                              {t('ai.viewDetails')}
-                            </Link>
-                          )}
                         </div>
                       ))}
                     </div>
@@ -301,6 +270,9 @@ export default function AiAssistant() {
             <input
               value={input}
               onChange={(e) => setInput(e.target.value)}
+              onKeyDown={(event) => {
+                if (event.key === 'Enter' && (event.nativeEvent.isComposing || event.keyCode === 229)) event.preventDefault();
+              }}
               placeholder={t('ai.placeholder')}
               aria-label="Search campus destinations"
               className="min-w-0 flex-1 rounded-xl border border-navy-200 bg-white px-3.5 py-2.5 text-sm outline-none transition focus:border-teal-500 focus:ring-2 focus:ring-teal-500/30"

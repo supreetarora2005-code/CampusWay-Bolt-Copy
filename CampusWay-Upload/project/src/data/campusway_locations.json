@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 1,
+  "coordinateReferenceSystem": "WGS84 / EPSG:4326",
+  "source": "User-supplied interpreted survey JSON, cross-checked against both original GPX files.",
+  "locationNote": "Survey waypoint coordinates are candidates and do not establish building entrance locations.",
+  "excludedSourceWaypointCount": 7,
+  "locations": [
+    {
+      "id": "main-gate",
+      "name": "Main Gate",
+      "aliases": [
+        "Main Gate",
+        "Exit (Main Gate)",
+        "Main Entrance",
+        "Gate",
+        "Entrance",
+        "ಮುಖ್ಯ ದ್ವಾರ",
+        "मुख्य द्वार"
+      ],
+      "category": "Academic Blocks",
+      "latitude": 12.9027561,
+      "longitude": 77.5192077,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "cprd",
+      "name": "CPRD",
+      "aliases": [
+        "CPRD",
+        "CPRD (1)"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9026135,
+      "longitude": 77.5190927,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "civil-aiml-block",
+      "name": "Civil & AIML Block",
+      "aliases": [
+        "Civil & AIML Block",
+        "Civil and AIML Department",
+        "Civil and AIML Block",
+        "Civil Block",
+        "AIML Block",
+        "Civil",
+        "AIML",
+        "Civil and AIML",
+        "ಸಿವಿಲ್",
+        "एआईएमएल"
+      ],
+      "category": "Academic Blocks",
+      "latitude": 12.9017105,
+      "longitude": 77.5175863,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "mechanical-block",
+      "name": "Mechanical Block",
+      "aliases": [
+        "Mechanical Block",
+        "Mech",
+        "Mech Block",
+        "Mechanical",
+        "ಯಾಂತ್ರಿಕ ಬ್ಲಾಕ್",
+        "मैकेनिकल ब्लॉक"
+      ],
+      "category": "Academic Blocks",
+      "latitude": 12.9016531,
+      "longitude": 77.5190929,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "administrative-block",
+      "name": "Administrative Block",
+      "aliases": [
+        "Administrative Block",
+        "Admin",
+        "Admin Block",
+        "Department of Chemistry",
+        "Chemistry",
+        "Department of Physics",
+        "Physics",
+        "Department of Mathematics",
+        "Mathematics",
+        "Maths",
+        "ಆಡಳಿತ ಬ್ಲಾಕ್",
+        "ರಸಾಯನಶಾಸ್ತ್ರ",
+        "ಭೌತಶಾಸ್ತ್ರ",
+        "गणित",
+        "रसायन विज्ञान",
+        "भौतिकी"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9022563,
+      "longitude": 77.5186278,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "canteen",
+      "name": "Canteen",
+      "aliases": [
+        "Canteen",
+        "Food Court",
+        "Foodcourt",
+        "Cafeteria",
+        "ಅಡುಗೆಮನೆ",
+        "ಕ್ಯಾಂಟೀನ್",
+        "कैंटीन"
+      ],
+      "category": "Canteen",
+      "latitude": 12.9006608,
+      "longitude": 77.5179429,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "it-block-mca",
+      "name": "IT Block & MCA",
+      "aliases": [
+        "IT Block & MCA",
+        "IT Block and Department of MCA",
+        "IT Block",
+        "MCA",
+        "IT",
+        "Information Technology Block",
+        "ಐಟಿ ಬ್ಲಾಕ್",
+        "आईटी ब्लॉक"
+      ],
+      "category": "Academic Blocks",
+      "latitude": 12.902035,
+      "longitude": 77.517883,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "new-cse-block",
+      "name": "New CSE Block",
+      "aliases": [
+        "New CSE Block",
+        "CSE New Block",
+        "New CSE"
+      ],
+      "category": "Academic Blocks",
+      "latitude": 12.9018357,
+      "longitude": 77.5179202,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "ece-vlsi-block",
+      "name": "ECE & VLSI Block",
+      "aliases": [
+        "ECE & VLSI Block",
+        "ECE department and VLSI design and tech.",
+        "ECE",
+        "VLSI",
+        "ECE Block",
+        "ಇಸಿಇ",
+        "ईसीई"
+      ],
+      "category": "Academic Blocks",
+      "latitude": 12.9024563,
+      "longitude": 77.5177216,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "department-of-physical-education-sports",
+      "name": "Department of Physical Education & Sports",
+      "aliases": [
+        "Department of Physical Education & Sports",
+        "Department of Physical education and sports"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9023175,
+      "longitude": 77.5181565,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "centre-of-excellence",
+      "name": "Centre of Excellence",
+      "aliases": [
+        "Centre of Excellence"
+      ],
+      "category": "Labs",
+      "latitude": 12.9003054,
+      "longitude": 77.5176001,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "boys-hostel",
+      "name": "Boys Hostel",
+      "aliases": [
+        "Boys Hostel"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9019092,
+      "longitude": 77.5172001,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "girls-hostel",
+      "name": "Girls Hostel",
+      "aliases": [
+        "Girls Hostel"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9024439,
+      "longitude": 77.5174728,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "student-activity-centre",
+      "name": "Student Activity Centre",
+      "aliases": [
+        "Student Activity Centre"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9025698,
+      "longitude": 77.5192577,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "mini-auditorium",
+      "name": "Mini Auditorium",
+      "aliases": [
+        "Mini Auditorium"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9005217,
+      "longitude": 77.518166,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "library",
+      "name": "Library",
+      "aliases": [
+        "Library",
+        "Books",
+        "ಗ್ರಂಥಾಲಯ",
+        "पुस्तकालय"
+      ],
+      "category": "Library",
+      "latitude": 12.9007635,
+      "longitude": 77.517684,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "mba-block",
+      "name": "MBA Block",
+      "aliases": [
+        "MBA Block"
+      ],
+      "category": "Academic Blocks",
+      "latitude": 12.9011141,
+      "longitude": 77.5189075,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "pu-college",
+      "name": "PU College",
+      "aliases": [
+        "PU College"
+      ],
+      "category": "Academic Blocks",
+      "latitude": 12.9003738,
+      "longitude": 77.5186741,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "first-grade-college",
+      "name": "First Grade College",
+      "aliases": [
+        "First Grade College",
+        "RNS First Grade College"
+      ],
+      "category": "Academic Blocks",
+      "latitude": 12.9010315,
+      "longitude": 77.5171107,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "cyber-security-architecture-block",
+      "name": "Cyber Security & Architecture Block",
+      "aliases": [
+        "Cyber Security & Architecture Block",
+        "Department of Cyber Security and School of Architecture",
+        "Department of Cyber Security and Architecture Block",
+        "Cyber Security",
+        "Architecture",
+        "Architecture Block",
+        "RNS School of Architecture",
+        "School of Architecture"
+      ],
+      "category": "Academic Blocks",
+      "latitude": 12.9014263,
+      "longitude": 77.5175799,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "department-of-bca",
+      "name": "Department of BCA",
+      "aliases": [
+        "Department of BCA",
+        "BCA"
+      ],
+      "category": "Academic Blocks",
+      "latitude": 12.901084,
+      "longitude": 77.5174559,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "controller-of-examination",
+      "name": "Controller of Examination",
+      "aliases": [
+        "Controller of Examination",
+        "COE"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9023829,
+      "longitude": 77.5180336,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "gymnasium",
+      "name": "Gymnasium",
+      "aliases": [
+        "Gymnasium",
+        "Gym"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9022788,
+      "longitude": 77.5181511,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "c-ground",
+      "name": "C Ground",
+      "aliases": [
+        "C Ground"
+      ],
+      "category": "Facilities",
+      "latitude": 12.8996246,
+      "longitude": 77.5169605,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "shiva-temple",
+      "name": "Shiva Temple",
+      "aliases": [
+        "Shiva Temple"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9000231,
+      "longitude": 77.5183735,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "gallery-area",
+      "name": "Gallery Area",
+      "aliases": [
+        "Gallery Area",
+        "Gallery",
+        "ಗ್ಯಾಲರಿ",
+        "गैलरी"
+      ],
+      "category": "Academic Blocks",
+      "latitude": 12.9020518,
+      "longitude": 77.5185393,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "canara-bank",
+      "name": "Canara Bank",
+      "aliases": [
+        "Canara Bank.",
+        "Canara Bank (1)"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9022613,
+      "longitude": 77.5185006,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "rn-shetty-statue",
+      "name": "RN Shetty Statue",
+      "aliases": [
+        "RN Shetty Statue",
+        "Dr. R.N. Shetty Statue"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9009544,
+      "longitude": 77.5182597,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "dr-r-n-shetty-auditorium",
+      "name": "Dr. R.N. Shetty Auditorium",
+      "aliases": [
+        "Dr. R.N. Shetty Auditorium",
+        "R.N. Shetty Auditorium",
+        "RNS Auditorium"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9005599,
+      "longitude": 77.5182455,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "basketball-court",
+      "name": "Basketball Court",
+      "aliases": [
+        "Basketball Court"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9020518,
+      "longitude": 77.5193468,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "washroom",
+      "name": "Washroom",
+      "aliases": [
+        "Washroom",
+        "Washroom(common)",
+        "Common Washroom"
+      ],
+      "category": "Facilities",
+      "latitude": 12.9025378,
+      "longitude": 77.5183952,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "parking-area",
+      "name": "Parking Area",
+      "aliases": [
+        "Parking Area",
+        "Parking"
+      ],
+      "category": "Facilities",
+      "latitude": 12.8999364,
+      "longitude": 77.5185896,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "rns-international-school",
+      "name": "RNS International School",
+      "aliases": [
+        "RNS International School",
+        "RN Shetty International School"
+      ],
+      "category": "Academic Blocks",
+      "latitude": 12.9002601,
+      "longitude": 77.5171079,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "department-of-bba",
+      "name": "Department of BBA",
+      "aliases": [
+        "Department of BBA"
+      ],
+      "category": "Academic Blocks",
+      "latitude": 12.9014126,
+      "longitude": 77.5172735,
+      "coordinateStatus": "survey_candidate",
+      "verificationStatus": "needs_field_verification",
+      "isRouteable": false,
+      "planDescription": null
+    },
+    {
+      "id": "academic-block-1",
+      "name": "Academic Block 1",
+      "aliases": [
+        "Academic Block-1",
+        "E & C Engineering Block"
+      ],
+      "category": "Academic Blocks",
+      "latitude": null,
+      "longitude": null,
+      "coordinateStatus": "plan_reference_only",
+      "verificationStatus": "name_reference_only",
+      "isRouteable": false,
+      "planDescription": "E & C Engineering, as labelled on the campus plan."
+    },
+    {
+      "id": "academic-block-2",
+      "name": "Academic Block 2",
+      "aliases": [
+        "Academic Block-2",
+        "CS Engineering Block",
+        "IS Engineering Block"
+      ],
+      "category": "Academic Blocks",
+      "latitude": null,
+      "longitude": null,
+      "coordinateStatus": "plan_reference_only",
+      "verificationStatus": "name_reference_only",
+      "isRouteable": false,
+      "planDescription": "CS & Engineering, IS & Engineering and MCA, as labelled on the campus plan."
+    },
+    {
+      "id": "academic-block-3",
+      "name": "Academic Block 3",
+      "aliases": [
+        "Academic Block-3",
+        "Data Science Block",
+        "EEE Block",
+        "Energy Engineering"
+      ],
+      "category": "Academic Blocks",
+      "latitude": null,
+      "longitude": null,
+      "coordinateStatus": "plan_reference_only",
+      "verificationStatus": "name_reference_only",
+      "isRouteable": false,
+      "planDescription": "CSE, Data Science, AI & ML, EEE and Energy Engineering, as labelled on the campus plan."
+    },
+    {
+      "id": "academic-block-4",
+      "name": "Academic Block 4",
+      "aliases": [
+        "Academic Block-4"
+      ],
+      "category": "Academic Blocks",
+      "latitude": null,
+      "longitude": null,
+      "coordinateStatus": "plan_reference_only",
+      "verificationStatus": "name_reference_only",
+      "isRouteable": false,
+      "planDescription": "ECE Engineering, as labelled on the campus plan."
+    },
+    {
+      "id": "academic-block-5",
+      "name": "Academic Block 5",
+      "aliases": [
+        "Academic Block-5"
+      ],
+      "category": "Academic Blocks",
+      "latitude": null,
+      "longitude": null,
+      "coordinateStatus": "plan_reference_only",
+      "verificationStatus": "name_reference_only",
+      "isRouteable": false,
+      "planDescription": "AI & ML and Civil Engineering, as labelled on the campus plan."
+    },
+    {
+      "id": "seminar-hall",
+      "name": "Seminar Hall",
+      "aliases": [
+        "Seminar Hall"
+      ],
+      "category": "Academic Blocks",
+      "latitude": null,
+      "longitude": null,
+      "coordinateStatus": "plan_reference_only",
+      "verificationStatus": "name_reference_only",
+      "isRouteable": false,
+      "planDescription": "Named on the campus plan; no matching surveyed coordinate was supplied."
+    },
+    {
+      "id": "play-ground",
+      "name": "Play Ground",
+      "aliases": [
+        "Play Ground",
+        "Playground"
+      ],
+      "category": "Academic Blocks",
+      "latitude": null,
+      "longitude": null,
+      "coordinateStatus": "plan_reference_only",
+      "verificationStatus": "name_reference_only",
+      "isRouteable": false,
+      "planDescription": "Named on the campus plan; no matching surveyed coordinate was supplied."
+    }
+  ]
+}

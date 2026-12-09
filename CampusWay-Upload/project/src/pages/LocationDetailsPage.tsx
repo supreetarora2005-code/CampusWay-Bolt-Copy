@@ -116,7 +116,7 @@ export default function LocationDetailsPage() {
             <div className="h-[360px] overflow-hidden rounded-2xl border border-navy-100 shadow-card sm:h-[480px]">
               <CampusMap locations={locations} highlightedId={location.id} />
             </div>
-            <p className="mt-3 text-xs text-navy-500">Map tiles © OpenStreetMap contributors.</p>
+            <p className="mt-3 text-xs text-navy-500">Surveyed campus markers and trace are shown without external map tiles.</p>
           </div>
         </div>
 

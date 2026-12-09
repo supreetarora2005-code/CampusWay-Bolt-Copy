@@ -56,13 +56,13 @@ const T: Dict = {
 
   // Sections
   'section.everything.title': { en: 'Everything at RNSIT, One Search Away', kn: 'ಆರ್‌ಎನ್‌ಎಸ್‌ಐಟಿ‌ನ ಎಲ್ಲವೂ, ಒಂದೇ ಹುಡುಕಾಟದಲ್ಲಿ', hi: 'आरएनएसआईटी का सब कुछ, एक खोज में' },
-  'section.everything.sub': { en: 'Browse official campus records by category. Map locations will grow as precise campus data is added.', kn: 'ಅಧಿಕೃತ ಕ್ಯಾಂಪಸ್ ದಾಖಲೆಗಳನ್ನು ವರ್ಗದ ಮೂಲಕ ನೋಡಿ. ನಿಖರ ಕ್ಯಾಂಪಸ್ ಮಾಹಿತಿ ಸೇರಿಸಿದಂತೆ ನಕ್ಷೆಯ ಸ್ಥಳಗಳು ಹೆಚ್ಚಾಗುತ್ತವೆ.', hi: 'श्रेणी के अनुसार आधिकारिक कैंपस रिकॉर्ड देखें। सटीक कैंपस डेटा जुड़ने पर मैप स्थान बढ़ेंगे।' },
+  'section.everything.sub': { en: 'Browse canonical campus destinations by category. Survey points are labeled clearly; unverified paths are not used for directions.', kn: 'ಕ್ಯಾಂಪಸ್ ಸ್ಥಳಗಳನ್ನು ವರ್ಗದ ಮೂಲಕ ನೋಡಿ. ಸಮೀಕ್ಷಿತ ಸ್ಥಳಗಳನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಗುರುತಿಸಲಾಗಿದೆ; ಪರಿಶೀಲಿಸದ ಮಾರ್ಗಗಳನ್ನು ದಿಕ್ಕುಗಳಿಗಾಗಿ ಬಳಸುವುದಿಲ್ಲ.', hi: 'कैंपस स्थानों को श्रेणी के अनुसार देखें। सर्वे स्थान स्पष्ट रूप से चिह्नित हैं; अपुष्ट रास्तों से दिशा-निर्देश नहीं दिए जाते।' },
   'section.how.title': { en: 'How CampusWay Works', kn: 'ಕ್ಯಾಂಪಸ್‌ವೇ ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ', hi: 'कैंपसवे कैसे काम करता है' },
   'section.how.sub': { en: 'Three simple steps from "Where is it?" to "I\'m here."', kn: '"ಎಲ್ಲಿದೆ?" ದಿಂದ "ನಾನು ಬಂದಿದ್ದೇನೆ" ವರೆಗೆ ಮೂರು ಸರಳ ಹಂತಗಳು.', hi: '"यह कहां है?" से "मैं आ गया" तक तीन आसान कदम।' },
   'section.testimonial': {
-    en: 'Locations appear only with verified coordinates and a published source; approximate campus references are clearly labeled.',
-    kn: 'ಪರಿಶೀಲಿಸಿದ ನಿರ್ದೇಶಾಂಕಗಳು ಮತ್ತು ಪ್ರಕಟಿತ ಮೂಲವಿರುವ ಸ್ಥಳಗಳು ಮಾತ್ರ ಕಾಣಿಸುತ್ತವೆ; ಅಂದಾಜು ಕ್ಯಾಂಪಸ್ ಉಲ್ಲೇಖಗಳನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಗುರುತಿಸಲಾಗುತ್ತದೆ.',
-    hi: 'स्थान केवल सत्यापित निर्देशांक और प्रकाशित स्रोत के साथ दिखते हैं; अनुमानित परिसर संदर्भ स्पष्ट रूप से चिह्नित हैं।',
+    en: 'Survey points are marked clearly; walking routes appear only after pedestrian paths are field-verified.',
+    kn: 'ಸಮೀಕ್ಷಿತ ಸ್ಥಳಗಳನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಗುರುತಿಸಲಾಗಿದೆ; ಪಾದಚಾರಿ ಮಾರ್ಗಗಳನ್ನು ಸ್ಥಳದಲ್ಲೇ ಪರಿಶೀಲಿಸಿದ ನಂತರವೇ ನಡೆದು ಹೋಗುವ ದಾರಿಗಳನ್ನು ತೋರಿಸಲಾಗುತ್ತದೆ.',
+    hi: 'सर्वे स्थान स्पष्ट रूप से चिह्नित हैं; पैदल मार्गों के मैदानी सत्यापन के बाद ही दिशा-निर्देश दिखाए जाते हैं.',
   },
   'section.testimonial.author': { en: 'CampusWay data standard', kn: 'ಕ್ಯಾಂಪಸ್‌ವೇ ಡೇಟಾ ಮಾನದಂಡ', hi: 'कैंपसवे डेटा मानक' },
   'section.cta': { en: 'Start Exploring', kn: 'ಅನ್ವೇಷಿಸಲು ಪ್ರಾರಂಭಿಸಿ', hi: 'एक्सप्लोर करना शुरू करें' },
@@ -73,13 +73,13 @@ const T: Dict = {
   'step1.title': { en: 'Search or Browse', kn: 'ಹುಡುಕಿ ಅಥವಾ ನೋಡಿ', hi: 'खोजें या ब्राउज़ करें' },
   'step1.text': { en: 'Type a building name, a department, or pick a category from the campus directory.', kn: 'ಕಟ್ಟಡದ ಹೆಸರು ಅಥವಾ ಇಲಾಖೆಯನ್ನು ಟೈಪ್ ಮಾಡಿ, ಅಥವಾ ವರ್ಗವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.', hi: 'भवन का नाम या विभाग टाइप करें, या श्रेणी चुनें।' },
   'step2.title': { en: 'See It on the Map', kn: 'ನಕ್ಷೆಯಲ್ಲಿ ನೋಡಿ', hi: 'मैप पर देखें' },
-  'step2.text': { en: 'Only campus locations with verified coordinates appear on the map; approximate reference points are clearly labeled.', kn: 'ಪರಿಶೀಲಿಸಿದ ನಿರ್ದೇಶಾಂಕಗಳಿರುವ ಸ್ಥಳಗಳು ಮಾತ್ರ ನಕ್ಷೆಯಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ; ಅಂದಾಜು ಉಲ್ಲೇಖ ಬಿಂದುಗಳನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಗುರುತಿಸಲಾಗುತ್ತದೆ.', hi: 'मानचित्र पर केवल सत्यापित निर्देशांक वाले स्थान दिखते हैं; अनुमानित संदर्भ बिंदुओं को स्पष्ट रूप से चिह्नित किया जाता है।' },
+  'step2.text': { en: 'See surveyed destination points on the campus map; their entrance positions still need field review.', kn: 'ಕ್ಯಾಂಪಸ್ ನಕ್ಷೆಯಲ್ಲಿ ಸಮೀಕ್ಷಿತ ಸ್ಥಳಗಳನ್ನು ನೋಡಿ; ಅವುಗಳ ಪ್ರವೇಶ ಬಿಂದುಗಳನ್ನು ಇನ್ನೂ ಸ್ಥಳದಲ್ಲೇ ಪರಿಶೀಲಿಸಬೇಕಿದೆ.', hi: 'कैंपस मानचित्र पर सर्वे किए गए स्थान देखें; उनके प्रवेश बिंदुओं का अभी मैदानी सत्यापन बाकी है।' },
   'step3.title': { en: 'Get Walking Directions', kn: 'ನಡೆದು ಹೋಗುವ ದಿಕ್ಕುಗಳನ್ನು ಪಡೆಯಿರಿ', hi: 'पैदल दिशा-निर्देश पाएं' },
-  'step3.text': { en: 'Share your location and request a route only to a verified, precise destination supported by the walking network.', kn: 'ನಿಮ್ಮ ಸ್ಥಳವನ್ನು ಹಂಚಿ, ನಡೆದು ಹೋಗುವ ಜಾಲ ಬೆಂಬಲಿಸುವ ಪರಿಶೀಲಿಸಿದ ನಿಖರ ಗಮ್ಯಸ್ಥಾನಕ್ಕೆ ಮಾತ್ರ ದಾರಿ ಕೇಳಿ.', hi: 'अपना स्थान साझा करें और पैदल नेटवर्क द्वारा समर्थित सत्यापित, सटीक गंतव्य के लिए ही मार्ग मांगें।' },
+  'step3.text': { en: 'Directions use only field-verified pedestrian paths. The supplied survey trace is not treated as a walking route.', kn: 'ದಿಕ್ಕುಗಳಿಗೆ ಸ್ಥಳದಲ್ಲೇ ಪರಿಶೀಲಿಸಿದ ಪಾದಚಾರಿ ಮಾರ್ಗಗಳನ್ನು ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ. ಒದಗಿಸಿದ ಸಮೀಕ್ಷಾ ಟ್ರ್ಯಾಕ್ ಅನ್ನು ನಡೆದು ಹೋಗುವ ಮಾರ್ಗವೆಂದು ಪರಿಗಣಿಸುವುದಿಲ್ಲ.', hi: 'दिशा-निर्देशों में केवल मैदानी रूप से सत्यापित पैदल रास्ते उपयोग होते हैं। दिए गए सर्वे ट्रैक को पैदल मार्ग नहीं माना जाता।' },
 
   // Explore
   'explore.title': { en: 'Explore RNSIT Campus', kn: 'ಆರ್‌ಎನ್‌ಎಸ್‌ಐಟಿ ಕ್ಯಾಂಪಸ್ ಅನ್ವೇಷಿಸಿ', hi: 'आरएनएसआईटी कैंपस एक्सप्लोर करें' },
-  'explore.subtitle': { en: 'Search verified campus locations, select a map pin, and request walking directions when an exact, routeable destination is available.', kn: 'ಪರಿಶೀಲಿಸಿದ ಕ್ಯಾಂಪಸ್ ಸ್ಥಳಗಳನ್ನು ಹುಡುಕಿ, ನಕ್ಷೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿ, ನಿಖರವಾದ ದಾರಿ-ಸಾಧ್ಯ ಗಮ್ಯಸ್ಥಾನ ಲಭ್ಯವಿದ್ದಾಗ ನಡೆದು ಹೋಗುವ ದಿಕ್ಕುಗಳನ್ನು ಪಡೆಯಿರಿ.', hi: 'सत्यापित कैंपस स्थान खोजें, मानचित्र पर चुनें और सटीक मार्ग-योग्य गंतव्य उपलब्ध होने पर पैदल दिशा-निर्देश पाएं।' },
+  'explore.subtitle': { en: 'Browse surveyed campus points and check whether a field-verified walking route connects them.', kn: 'ಸಮೀಕ್ಷೆ ಮಾಡಿದ ಕ್ಯಾಂಪಸ್ ಸ್ಥಳಗಳನ್ನು ನೋಡಿ; ಸ್ಥಳದಲ್ಲೇ ದೃಢಪಡಿಸಿದ ನಡೆದುಹೋಗುವ ಮಾರ್ಗ ಲಭ್ಯವಿದೆಯೇ ಪರಿಶೀಲಿಸಿ.', hi: 'सर्वे किए गए कैंपस स्थान देखें और जाँचें कि उन्हें जोड़ने वाला पैदल मार्ग सत्यापित है या नहीं।' },
   'explore.search': { en: 'Search Location', kn: 'ಸ್ಥಳ ಹುಡುಕಿ', hi: 'स्थान खोजें' },
   'explore.searchPlaceholder': { en: 'Building, department, facility…', kn: 'ಕಟ್ಟಡ, ಇಲಾಖೆ, ಸೌಲಭ್ಯ…', hi: 'भवन, विभाग, सुविधा…' },
   'explore.categories': { en: 'Categories', kn: 'ವರ್ಗಗಳು', hi: 'श्रेणियां' },
@@ -136,9 +136,9 @@ const T: Dict = {
     hi: 'आरएनएसआईटी जैसे बड़े कैंपस में भ्रम हो सकता है — विशेषकर प्रवेश और परीक्षा के दिनों में। कैंपसवे उस भ्रम को दूर करने के लिए बनाया गया है।',
   },
   'about.purposeText2': {
-    en: 'CampusWay now reads verified location records from the connected campus database. The map labels approximate references, and walking directions remain disabled until precise building or entrance coordinates are verified.',
-    kn: 'ಕ್ಯಾಂಪಸ್‌ವೇ ಸಂಪರ್ಕಿತ ಡೇಟಾಬೇಸ್‌ನಿಂದ ಪರಿಶೀಲಿಸಿದ ಸ್ಥಳದ ದಾಖಲೆಗಳನ್ನು ಪಡೆಯುತ್ತದೆ. ಅಂದಾಜು ಉಲ್ಲೇಖಗಳನ್ನು ನಕ್ಷೆಯಲ್ಲಿ ಗುರುತಿಸಲಾಗುತ್ತದೆ; ಕಟ್ಟಡ ಅಥವಾ ಪ್ರವೇಶದ್ವಾರದ ನಿಖರ ನಿರ್ದೇಶಾಂಕಗಳನ್ನು ಪರಿಶೀಲಿಸುವವರೆಗೆ ನಡೆದು ಹೋಗುವ ದಿಕ್ಕುಗಳು ಲಭ್ಯವಿರುವುದಿಲ್ಲ.',
-    hi: 'कैंपसवे अब जुड़े हुए कैंपस डेटाबेस से सत्यापित स्थान रिकॉर्ड पढ़ता है। अनुमानित संदर्भों को मानचित्र पर चिह्नित किया जाता है और सटीक भवन या प्रवेश निर्देशांक सत्यापित होने तक पैदल दिशा-निर्देश उपलब्ध नहीं होंगे।',
+    en: 'CampusWay uses canonical campus names alongside the supplied GPS survey. The recorded trace is shown for reference only, not as a walking route; pedestrian connections need field verification before directions are enabled.',
+    kn: 'ಕ್ಯಾಂಪಸ್‌ವೇ ಒದಗಿಸಿದ GPS ಸಮೀಕ್ಷೆಯೊಂದಿಗೆ ಪ್ರಮಾಣಿತ ಕ್ಯಾಂಪಸ್ ಹೆಸರುಗಳನ್ನು ಬಳಸುತ್ತದೆ. ದಾಖಲಾದ ಟ್ರ್ಯಾಕ್ ಉಲ್ಲೇಖಕ್ಕಾಗಿ ಮಾತ್ರ; ಅದನ್ನು ನಡೆದು ಹೋಗುವ ಮಾರ್ಗವೆಂದು ಪರಿಗಣಿಸುವುದಿಲ್ಲ. ದಿಕ್ಕುಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುವ ಮೊದಲು ಪಾದಚಾರಿ ಸಂಪರ್ಕಗಳನ್ನು ಸ್ಥಳದಲ್ಲೇ ಪರಿಶೀಲಿಸಬೇಕು.',
+    hi: 'कैंपसवे दिए गए GPS सर्वे के साथ मानक कैंपस नामों का उपयोग करता है। दर्ज ट्रैक केवल संदर्भ के लिए है, इसे पैदल मार्ग नहीं माना जाता; दिशा-निर्देश चालू करने से पहले पैदल संपर्कों का मैदानी सत्यापन आवश्यक है।',
   },
   'about.includes': { en: 'What CampusWay Includes', kn: 'ಕ್ಯಾಂಪಸ್‌ವೇ‌ನಲ್ಲಿ ಏನಿದೆ', hi: 'कैंपसवे में क्या शामिल है' },
   'about.includesSub': { en: 'Everything works together as one complete navigation experience.', kn: 'ಎಲ್ಲವೂ ಒಟ್ಟಿಗೆ ಸಂಪೂರ್ಣ ನ್ಯಾವಿಗೇಶನ್ ಅನುಭವವನ್ನು ನೀಡುತ್ತದೆ.', hi: 'सब कुछ मिलकर एक संपूर्ण नेविगेशन अनुभव बनाता है।' },
@@ -172,6 +172,7 @@ const T: Dict = {
   'ai.walkTime': { en: 'min walk from the Main Gate', kn: 'ನಿಮಿಷ ಮುಖ್ಯ ದ್ವಾರದಿಂದ', hi: 'मिनट पैदल मुख्य गेट से' },
   'ai.viewDetails': { en: 'View details', kn: 'ವಿವರ ನೋಡಿ', hi: 'विवरण देखें' },
   'ai.navigateTo': { en: 'Navigate here', kn: 'ಇಲ್ಲಿಗೆ ನ್ಯಾವಿಗೇಟ್', hi: 'यहां नेविगेट करें' },
+  'ai.send': { en: 'Send', kn: 'ಕಳುಹಿಸಿ', hi: 'भेजें' },
   'ai.you': { en: 'You', kn: 'ನೀವು', hi: 'आप' },
 
   // Footer
@@ -183,7 +184,7 @@ const T: Dict = {
     kn: 'ವಿದ್ಯಾರ್ಥಿಗಳು, ಸಿಬ್ಬಂದಿ ಮತ್ತು ಸಂದರ್ಶಕರು ಸ್ಪಷ್ಟ ಮೂಲಾಧಾರಿತ ಸ್ಥಳ ಮಾಹಿತಿಯೊಂದಿಗೆ ದಾರಿ ಕಂಡುಕೊಳ್ಳಲು ಕ್ಯಾಂಪಸ್‌ವೇ ನಕ್ಷೆ ಮತ್ತು ಹುಡುಕಬಹುದಾದ ಡೈರೆಕ್ಟರಿಯನ್ನು ಒದಗಿಸುತ್ತದೆ.',
     hi: 'कैंपसवे छात्रों, कर्मचारियों और आगंतुकों को स्रोत-आधारित स्थान जानकारी के साथ रास्ता खोजने में मदद करने के लिए बनाया गया कैंपस मैप और खोज योग्य डायरेक्टरी है.',
   },
-  'footer.note': { en: 'Map pins are shown only for locations with verified coordinates.', kn: 'ಪರಿಶೀಲಿಸಿದ ನಿರ್ದೇಶಾಂಕಗಳಿರುವ ಸ್ಥಳಗಳಿಗೆ ಮಾತ್ರ ನಕ್ಷೆಯ ಪಿನ್‌ಗಳನ್ನು ತೋರಿಸಲಾಗುತ್ತದೆ.', hi: 'मैप पिन केवल सत्यापित निर्देशांक वाले स्थानों के लिए दिखाए जाते हैं।' },
+  'footer.note': { en: 'Survey pins are reference points; unverified traces are not walking directions.', kn: 'ಸಮೀಕ್ಷಾ ಪಿನ್‌ಗಳು ಉಲ್ಲೇಖ ಬಿಂದುಗಳು; ಪರಿಶೀಲಿಸದ ಟ್ರ್ಯಾಕ್‌ಗಳು ನಡೆದು ಹೋಗುವ ದಿಕ್ಕುಗಳಲ್ಲ.', hi: 'सर्वे पिन संदर्भ बिंदु हैं; अपुष्ट ट्रैक पैदल दिशा-निर्देश नहीं हैं।' },
   'footer.rights': { en: 'Smart Campus Navigation Platform', kn: 'ಸ್ಮಾರ್ಟ್ ಕ್ಯಾಂಪಸ್ ನ್ಯಾವಿಗೇಶನ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್', hi: 'स्मार्ट कैंपस नेविगेशन प्लेटफॉर्म' },
 
   // Categories
